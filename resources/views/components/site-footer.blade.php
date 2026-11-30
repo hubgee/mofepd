@@ -149,7 +149,7 @@
                             <div id="block-copyright" class="block block-block-content">
                                 <div class="content">
                                     <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item">
-                                        <p>&copy; MoFEPD. Site developed by <a href="http://www.idias.mw" target="_blank" rel="noopener">Idias Corporation Ltd</a></p>
+                                        <p>&copy; MoFEPD. Site developed by <a href="http://egov.gov.mw" target="_blank" rel="noopener">The Department of E-Government</a></p>
                                     </div>
                                 </div>
                             </div>

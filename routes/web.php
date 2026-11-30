@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\DepartmentController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -20,3 +21,5 @@ Route::view('/resources', 'pages.home')->name('resources');
 Route::view('/related-systems', 'pages.home')->name('systems');
 Route::view('/faqs', 'pages.home')->name('faqs');
 Route::view('/contact', 'pages.home')->name('contact');
+
+Route::get('/departments/treasury', [DepartmentController::class, 'treasury'])->name('departments.treasury');
