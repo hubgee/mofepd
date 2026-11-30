@@ -1,13 +1,13 @@
-@extends('layouts.portal')
+@extends('layouts.site')
 
 @section('title', 'Ministry of Finance Economic Planning and Decentralization')
 
 @section('content')
     @php
         $slides = [
-            ['title' => 'Malawi Parliament', 'alt' => 'Malawi Parliament', 'image' => asset('documents/uploads/2024-03/malawi-parliament.png'), 'description' => 'Malawi Parliament is the supreme legislative body in Malawi', 'url' => route('resources')],
-            ['title' => 'Malawi Economy', 'alt' => 'Malawi maize production', 'image' => asset('documents/uploads/2024-03/Malawi Maize.jpg'), 'description' => "Malawi's economy largely depends on agriculture which accounts for 1⁄3 of the country's GDP and 80% of export revenue", 'url' => route('resources')],
-            ['title' => 'Ministry Headquarters', 'alt' => 'Ministry Headquarters', 'image' => asset('documents/uploads/2024-03/capital hill_2.jpg'), 'description' => 'Located at Capital Hill, the Ministry Headquarters provides leadership for the whole Ministry', 'url' => route('about')],
+            ['title' => 'Malawi Parliament', 'alt' => 'Malawi Parliament', 'image' => asset('images/content/2024-03/malawi-parliament.png'), 'description' => 'Malawi Parliament is the supreme legislative body in Malawi', 'url' => route('resources')],
+            ['title' => 'Malawi Economy', 'alt' => 'Malawi maize production', 'image' => asset('images/content/2024-03/malawi-maize.jpg'), 'description' => "Malawi's economy largely depends on agriculture which accounts for 1⁄3 of the country's GDP and 80% of export revenue", 'url' => route('resources')],
+            ['title' => 'Ministry Headquarters', 'alt' => 'Ministry Headquarters', 'image' => asset('images/content/2024-03/ministry-headquarters.jpg'), 'description' => 'Located at Capital Hill, the Ministry Headquarters provides leadership for the whole Ministry', 'url' => route('about')],
         ];
 
         $latestResources = [
@@ -19,10 +19,10 @@
         ];
 
         $departments = [
-            ['name' => 'Treasury', 'url' => route('departments') . '#treasury', 'image' => asset('documents/uploads/styles/large/public/2024-03/treasury1_0.jpg'), 'body' => '<p>Treasury comprises five divisions namely Economic Affairs, Revenue Policy, Debt &amp; Aid, Administration and Budget:</p><ol><li>…</li></ol>'],
-            ['name' => 'Economic Planning and Decentralization', 'url' => route('departments') . '#epd', 'image' => asset('documents/uploads/styles/large/public/2024-03/grow-money4_0.jpg'), 'body' => '<p><strong>Monitoring and Evaluation</strong><br>The Monitoring and Evaluation Division is mandated to monitor and evaluate projects and…</p>'],
-            ['name' => 'Accountant General', 'url' => route('departments') . '#accountant-general', 'image' => asset('documents/uploads/styles/large/public/2024-03/files2_4.jpg'), 'body' => '<p><strong>Core Values</strong></p><ul><li>Excellent customer care</li><li>Efficiency and Effectiveness</li><li>Team work</li><li>…</li></ul>'],
-            ['name' => 'National Statistical Office', 'url' => route('departments') . '#nso', 'image' => asset('documents/uploads/styles/large/public/2024-03/statistics_2.jpg'), 'body' => '<p>The <a href="http://www.nsomalawi.mw" target="_blank" rel="noopener">National Statistical Office</a> operates under the Statistics Act of 2013 as the main…</p>'],
+            ['name' => 'Treasury', 'url' => route('departments') . '#treasury', 'image' => asset('images/content/large/2024-03/treasury.jpg'), 'body' => '<p>Treasury comprises five divisions namely Economic Affairs, Revenue Policy, Debt &amp; Aid, Administration and Budget:</p><ol><li>…</li></ol>'],
+            ['name' => 'Economic Planning and Decentralization', 'url' => route('departments') . '#epd', 'image' => asset('images/content/large/2024-03/economic-planning.jpg'), 'body' => '<p><strong>Monitoring and Evaluation</strong><br>The Monitoring and Evaluation Division is mandated to monitor and evaluate projects and…</p>'],
+            ['name' => 'Accountant General', 'url' => route('departments') . '#accountant-general', 'image' => asset('images/content/large/2024-03/accountant-general.jpg'), 'body' => '<p><strong>Core Values</strong></p><ul><li>Excellent customer care</li><li>Efficiency and Effectiveness</li><li>Team work</li><li>…</li></ul>'],
+            ['name' => 'National Statistical Office', 'url' => route('departments') . '#nso', 'image' => asset('images/content/large/2024-03/national-statistical-office.jpg'), 'body' => '<p>The <a href="http://www.nsomalawi.mw" target="_blank" rel="noopener">National Statistical Office</a> operates under the Statistics Act of 2013 as the main…</p>'],
         ];
 
         $relatedSystems = [
@@ -36,14 +36,14 @@
             [
                 'title' => 'GOVERNMENT OF MALAWI GETS K4.4 BILLION FOR LILONGWE ROAD REHABILITATION EQUIPMENT FROM GOVERNMENT AND PEOPLE OF JAPAN',
                 'url' => route('news'),
-                'images' => [asset('documents/uploads/styles/large/public/2026-10/93fb793d-c106-41b1-994d-31cc758ba6ed.jpeg'), asset('documents/uploads/styles/large/public/2026-10/d88be6c7-fd21-4aab-847e-11841ce2c21a.jpeg')],
+                'images' => [asset('images/content/large/2026-10/japan-road-equipment-1.jpeg'), asset('images/content/large/2026-10/japan-road-equipment-2.jpeg')],
                 'meta' => 'dbadmin | 30 Oct 2026<br>0 comments',
                 'body' => 'The Government of Japan has signed a financial agreement worth 400 million Japanese Yen, equivalent to US$2.7 million (K4.4 billion), with the…',
             ],
             [
                 'title' => 'Government welcomes €143 Million EU investment package',
                 'url' => route('news'),
-                'images' => [asset('documents/uploads/styles/large/public/2026-08/Minster1.jpg')],
+                'images' => [asset('images/content/large/2026-08/eu-investment.jpg')],
                 'meta' => 'dbadmin | 28 Aug 2026<br>0 comments',
                 'body' => 'Government has welcomed the European Union’s 2026 Annual Action Plan, which will provide a €143 million investment package to support Malawi’s…',
             ],
@@ -57,27 +57,27 @@
             [
                 'title' => 'Minister of Finance Economic, Planning and Decentralization Engages Japanese Government Delegation to Strengthen Bilateral Cooperation at Capital Hill',
                 'url' => route('news'),
-                'images' => [asset('documents/uploads/styles/large/public/2026-02/WhatsApp Image 2026-02-11 at 6.34.04 PM.jpeg')],
+                'images' => [asset('images/content/large/2026-02/minister-japan-delegation.jpeg')],
                 'meta' => 'KKaipa | 11 Feb 2026<br>0 comments',
                 'body' => 'Lilongwe, February 11, 2026<br>Minister of Finance, Economic Planning and Decentralization, Honourable Joseph Mathyola Mwanamvekha, on…',
             ],
         ];
 
         $partners = [
-            ['name' => 'World Bank Logo', 'url' => 'https://www.worldbank.org/en/country/malawi', 'image' => asset('documents/uploads/2024-03/world-bank.png')],
-            ['name' => 'European Union Logo', 'url' => 'https://www.eeas.europa.eu/delegations/malawi_en', 'image' => asset('documents/uploads/2024-03/eu-logo.png')],
-            ['name' => 'IMF Logo', 'url' => 'https://www.imf.org/en/Countries/MWI', 'image' => asset('documents/uploads/2025-02/IMF_Logo.png')],
-            ['name' => 'African Development Bank Logo', 'url' => 'https://www.afdb.org/en/countries/southern-africa/malawi', 'image' => asset('documents/uploads/2024-03/ADB.png')],
-            ['name' => 'JICA Logo', 'url' => 'https://www.jica.go.jp/english/overseas/malawi/office/index.html', 'image' => asset('documents/uploads/2024-03/JICA.png')],
-            ['name' => "Norwegian People's Aid Logo", 'url' => 'https://www.npaid.org', 'image' => asset('documents/uploads/2024-03/NPA.jpg')],
-            ['name' => 'USAID Logo', 'url' => 'https://www.usaid.gov/malawi', 'image' => asset('documents/uploads/2024-03/USAID.png')],
-            ['name' => 'UNDP Logo', 'url' => 'https://www.mw.undp.org', 'image' => asset('documents/uploads/2024-03/UNDP.png')],
-            ['name' => 'UNICEF Logo', 'url' => 'https://www.unicef.org/malawi', 'image' => asset('documents/uploads/2024-03/UNICEF.jpg')],
-            ['name' => 'GIZ Logo', 'url' => 'https://www.giz.de/en/worldwide/341.html', 'image' => asset('documents/uploads/2024-03/GIZ_2.png')],
+            ['name' => 'World Bank Logo', 'url' => 'https://www.worldbank.org/en/country/malawi', 'image' => asset('images/content/2024-03/world-bank.png')],
+            ['name' => 'European Union Logo', 'url' => 'https://www.eeas.europa.eu/delegations/malawi_en', 'image' => asset('images/content/2024-03/european-union.png')],
+            ['name' => 'IMF Logo', 'url' => 'https://www.imf.org/en/Countries/MWI', 'image' => asset('images/content/2025-02/imf.png')],
+            ['name' => 'African Development Bank Logo', 'url' => 'https://www.afdb.org/en/countries/southern-africa/malawi', 'image' => asset('images/content/2024-03/adb.png')],
+            ['name' => 'JICA Logo', 'url' => 'https://www.jica.go.jp/english/overseas/malawi/office/index.html', 'image' => asset('images/content/2024-03/jica.png')],
+            ['name' => "Norwegian People's Aid Logo", 'url' => 'https://www.npaid.org', 'image' => asset('images/content/2024-03/npa.jpg')],
+            ['name' => 'USAID Logo', 'url' => 'https://www.usaid.gov/malawi', 'image' => asset('images/content/2024-03/usaid.png')],
+            ['name' => 'UNDP Logo', 'url' => 'https://www.mw.undp.org', 'image' => asset('images/content/2024-03/undp.png')],
+            ['name' => 'UNICEF Logo', 'url' => 'https://www.unicef.org/malawi', 'image' => asset('images/content/2024-03/unicef.jpg')],
+            ['name' => 'GIZ Logo', 'url' => 'https://www.giz.de/en/worldwide/341.html', 'image' => asset('images/content/2024-03/giz.png')],
         ];
     @endphp
 
-    <x-portal.slideshow :slides="$slides" />
+    <x-slideshow :slides="$slides" />
 
     <div id="page-start" class="clearfix"></div>
 
@@ -88,7 +88,7 @@
                     <section class="col-md-6 col-md-push-3">
                         <div id="main" class="clearfix main main-area fade in">
                             <div class="region region-content">
-                                <div id="block-startupgrowth-content" class="block block-system block-system-main-block">
+                                <div id="site-content" class="block block-system block-system-main-block">
                                     <div class="content">
                                         <article about="/home" class="node node--type-page node--view-mode-full clearfix">
                                             <div class="node--content-container">
@@ -125,7 +125,7 @@
                                                     <div class="views-field views-field-field-mt-banner-image-1">
                                                         <div class="field-content">
                                                             <a href="{{ route('about') }}#leadership" hreflang="en">
-                                                                <img src="{{ asset('documents/uploads/styles/large_portrait/public/2025-10/Joseph_Mwanamvekha.jpeg') }}" width="450" height="400" alt="Hon. Joseph Mwanamvekha" title="Minister of Finance, Economic Planning and Decentralization" class="image-style-large-portrait">
+                                                                <img src="{{ asset('images/content/large-portrait/2025-10/minister-joseph-mwanamvekha.jpeg') }}" width="450" height="400" alt="Hon. Joseph Mwanamvekha" title="Minister of Finance, Economic Planning and Decentralization" class="image-style-large-portrait">
                                                             </a>
                                                         </div>
                                                     </div>
@@ -320,11 +320,14 @@
                                     <div class="views-element-container block block-views" id="block-views-block-partners-block-1">
                                         <h2 class="title">Partners</h2>
                                         <div class="content">
-                                            <div class="partners-strip">
-                                                @foreach ($partners as $partner)
-                                                    <div><a href="{{ $partner['url'] }}" target="_blank" rel="noopener"><img src="{{ $partner['image'] }}" alt="{{ $partner['name'] }}"></a></div>
-                                                @endforeach
-                                            </div>
+<div class="partners-strip-wrap">
+    <div class="partners-strip" id="partnersStrip">
+        @foreach ($partners as $partner)
+            <div><a href="{{ $partner['url'] }}" target="_blank" rel="noopener"><img src="{{ $partner['image'] }}" alt="{{ $partner['name'] }}"></a></div>
+        @endforeach
+    </div>
+    <div class="partners-dots" id="partnersDots"></div>
+</div>
                                         </div>
                                     </div>
                                 </div>
@@ -335,5 +338,35 @@
             </div>
         </div>
     </div>
+<script>
+(function () {
+    var strip = document.getElementById('partnersStrip');
+    var dots = document.getElementById('partnersDots');
+    if (!strip || !dots) return;
+    function buildDots() {
+        dots.innerHTML = '';
+        var items = strip.children.length;
+        var perView = Math.max(1, Math.floor(strip.clientWidth / 200));
+        var pages = Math.ceil(items / perView);
+        for (var i = 0; i < pages; i++) {
+            var b = document.createElement('button');
+            b.className = 'dot' + (i === 0 ? ' active' : '');
+            b.type = 'button';
+            b.addEventListener('click', function (idx) {
+                return function () {
+                    strip.scrollTo({ left: idx * strip.clientWidth, behavior: 'smooth' });
+                };
+            }(i));
+            dots.appendChild(b);
+        }
+    }
+    buildDots();
+    window.addEventListener('resize', buildDots);
+    strip.addEventListener('scroll', function () {
+        var idx = Math.round(strip.scrollLeft / strip.clientWidth);
+        dots.querySelectorAll('.dot').forEach(function (d, i) { d.classList.toggle('active', i === idx); });
+    });
+})();
+</script>
 @endsection
  
