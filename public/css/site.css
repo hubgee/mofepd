@@ -484,7 +484,16 @@
     }
 }
 
-/* Sidebar news (department pages) ------------------------------------------- */
+/* Sidebar news (department pages) -------------------------------------------
+   Single override layer for department page news sidebar.
+   All conflicting rules removed from colors.css and components.css.
+   Selector uses #sidebar-second ID for higher specificity.
+   ------------------------------------------------------------------------- */
+#sidebar-second .view-sidebar-latest-news-and-events {
+    margin: 0;
+    padding: 0;
+}
+
 #sidebar-second .view-sidebar-latest-news-and-events .view-content {
     display: flex;
     flex-direction: column;
@@ -499,6 +508,9 @@
     align-items: flex-start;
     padding: 12px 0;
     border-bottom: 1px solid #eee;
+    clear: both;
+    float: none;
+    width: auto;
 }
 
 #sidebar-second .view-sidebar-latest-news-and-events .views-row:last-child {
@@ -510,6 +522,8 @@
     flex: 0 0 auto;
     margin: 0;
     padding: 0;
+    width: auto;
+    display: block;
 }
 
 #sidebar-second .view-sidebar-latest-news-and-events .views-field-field-image img {
@@ -519,6 +533,12 @@
     object-fit: cover;
     border-radius: 4px;
     background-color: #f5f5f5;
+}
+
+#sidebar-second .view-sidebar-latest-news-and-events .views-field-title {
+    margin: 0;
+    padding: 0;
+    display: block;
 }
 
 #sidebar-second .view-sidebar-latest-news-and-events .views-field-title .field-content a {
@@ -536,6 +556,7 @@
     text-decoration: none;
 }
 
+#sidebar-second .view-sidebar-latest-news-and-events .views-field-nothing,
 #sidebar-second .view-sidebar-latest-news-and-events .views-field-nothing .field-content {
     display: block;
     margin: 0 0 6px;
@@ -544,6 +565,8 @@
     line-height: 1.4;
 }
 
+#sidebar-second .view-sidebar-latest-news-and-events .views-field-body,
+#sidebar-second .view-sidebar-latest-news-and-events .views-field-body p,
 #sidebar-second .view-sidebar-latest-news-and-events .views-field-body .field-content {
     display: block;
     margin: 0;
@@ -555,6 +578,7 @@
 #sidebar-second .view-sidebar-latest-news-and-events .more-link {
     margin-top: 10px;
     padding: 0;
+    display: block;
 }
 
 #sidebar-second .view-sidebar-latest-news-and-events .more-link a {
