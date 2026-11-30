@@ -503,14 +503,29 @@
 }
 
 #sidebar-second .view-sidebar-latest-news-and-events .views-row {
-    display: flex;
-    gap: 12px;
-    align-items: flex-start;
+    display: grid;
+    grid-template-columns: 90px minmax(0, 1fr);
+    column-gap: 12px;
+    row-gap: 4px;
+    align-items: start;
     padding: 12px 0;
     border-bottom: 1px solid #eee;
     clear: both;
     float: none;
     width: auto;
+    min-width: 0;
+}
+
+#sidebar-second .view-sidebar-latest-news-and-events .views-field-field-mt-video {
+    display: none;
+}
+
+#sidebar-second .view-sidebar-latest-news-and-events .views-field-title,
+#sidebar-second .view-sidebar-latest-news-and-events .views-field-nothing,
+#sidebar-second .view-sidebar-latest-news-and-events .views-field-body {
+    grid-column: 2;
+    min-width: 0;
+    margin-left: 0;
 }
 
 #sidebar-second .view-sidebar-latest-news-and-events .views-row:last-child {
@@ -519,10 +534,12 @@
 }
 
 #sidebar-second .view-sidebar-latest-news-and-events .views-field-field-image {
-    flex: 0 0 auto;
+    grid-column: 1;
+    grid-row: 1 / span 3;
     margin: 0;
     padding: 0;
     width: auto;
+    float: none;
     display: block;
 }
 

@@ -246,7 +246,7 @@
                     </section>
 
                     <aside class="col-md-4">
-                        <section id="sidebar-second" class="sidebar sidebar-second clearfix fade">
+                        <section id="sidebar-second" class="sidebar sidebar-second clearfix fade in">
                             <div class="region region-sidebar-second">
                                 <div id="block-views-block-sidebar-latest-news-and-events-block-1" class="views-element-container block block-views">
                                     <h2 class="title">News</h2>

@@ -10,6 +10,9 @@ class DepartmentTest extends TestCase
     {
         $response = $this->get('/departments/treasury');
 
-        $response->assertStatus(200);
+        $response->assertOk();
+        $response->assertSee('id="sidebar-second" class="sidebar sidebar-second clearfix fade in"', false);
+        $response->assertSee('GOVERNMENT OF MALAWI GETS K4.4 BILLION FOR LILONGWE ROAD REHABILITATION EQUIPMENT FROM GOVERNMENT AND PEOPLE OF JAPAN', false);
+        $response->assertSee('More News', false);
     }
 }
