@@ -86,7 +86,7 @@
             <div class="container">
                 <div class="row">
                     <section class="col-md-6 col-md-push-3">
-                        <div id="main" class="clearfix main main-area fade">
+                        <div id="main" class="clearfix main main-area fade in">
                             <div class="region region-content">
                                 <div id="block-startupgrowth-content" class="block block-system block-system-main-block">
                                     <div class="content">
@@ -115,7 +115,7 @@
                     </section>
 
                     <aside class="col-md-3 col-md-pull-6">
-                        <section id="sidebar-first" class="sidebar sidebar-first clearfix fade">
+                        <section id="sidebar-first" class="sidebar sidebar-first clearfix fade in">
                             <div class="region region-sidebar-first">
                                 <div class="views-element-container block block-views" id="block-views-block-minister-block-1">
                                     <div class="content">
@@ -142,7 +142,7 @@
                     </aside>
 
                     <aside class="col-md-3">
-                        <section id="sidebar-second" class="sidebar sidebar-second clearfix fade">
+                        <section id="sidebar-second" class="sidebar sidebar-second clearfix fade in">
                             <div class="region region-sidebar-second">
                                 <div class="views-element-container block block-views" id="block-views-block-resources-latest-block-1">
                                     <h2 class="title">Latest Resources</h2>
@@ -179,7 +179,7 @@
 
         <div id="highlighted" class="clearfix highlighted colored-region">
             <div class="container">
-                <div id="highlighted-inside" class="clearfix highlighted-inside fade">
+                <div id="highlighted-inside" class="clearfix highlighted-inside fade in">
                     <div class="row">
                         <div class="col-md-12">
                             <div class="highlighted-area">
@@ -213,7 +213,7 @@
         <div id="highlighted-bottom" class="clearfix highlighted-bottom colored-region black">
             <div id="highlighted-bottom-transparent-bg" class="highlighted-bottom-transparent-bg"></div>
             <div class="container">
-                <div id="highlighted-bottom-inside" class="clearfix highlighted-bottom-inside fade">
+                <div id="highlighted-bottom-inside" class="clearfix highlighted-bottom-inside fade in">
                     <div class="row">
                         <div class="col-md-8">
                             <div id="highlighted-bottom-first" class="highlighted-bottom-first">
@@ -273,7 +273,7 @@
 
         <div id="featured-top" class="clearfix featured-top white-region">
             <div class="container">
-                <div id="featured-top-inside" class="clearfix featured-top-inside fade">
+                <div id="featured-top-inside" class="clearfix featured-top-inside fade in">
                     <div class="row">
                         <div class="col-md-12">
                             <div class="featured-top-area">
@@ -312,7 +312,7 @@
 
         <div id="featured" class="clearfix featured white-region">
             <div class="container">
-                <div id="featured-inside" class="clearfix featured-inside fade">
+                <div id="featured-inside" class="clearfix featured-inside fade in">
                     <div class="row">
                         <div class="col-md-12">
                             <div class="featured-area">

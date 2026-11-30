@@ -177,7 +177,8 @@
     cursor: pointer;
 }
 
-.related-system-details {
+.related-system-details.collapse {
+    display: block;
     border-top: 1px solid #dfdfdf;
     padding: 5px 10px;
     margin: 0 10px;

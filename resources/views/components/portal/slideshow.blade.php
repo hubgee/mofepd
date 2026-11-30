@@ -17,6 +17,7 @@
                                             @foreach ($slides as $index => $slide)
                                                 <li data-transition="fade"
                                                     data-title="{{ $slide['title'] }}"
+                                                    @class(['is-active' => $index === 0])
                                                     :class="active === {{ $index }} ? 'is-active' : ''">
                                                     <img src="{{ $slide['image'] }}" width="1950" height="500" alt="{{ $slide['alt'] }}" typeof="foaf:Image">
                                                     <div class="tp-caption title-teaser-text">

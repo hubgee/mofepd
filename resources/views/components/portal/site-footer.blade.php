@@ -3,7 +3,7 @@
     <div class="container">
         <div class="row">
             <div class="col-sm-6 col-md-3">
-                <div class="footer-area fade">
+                <div class="footer-area fade in">
                     <div class="region region-footer-first">
                         <div id="block-getintouch" class="block block-block-content">
                             <h2 class="title">Contact Us</h2>
@@ -25,7 +25,7 @@
             </div>
 
             <div class="col-sm-6 col-md-3">
-                <div class="footer-area fade">
+                <div class="footer-area fade in">
                     <div class="region region-footer-second">
                         <nav role="navigation" aria-labelledby="block-aboutus-menu" id="block-aboutus" class="block block-menu navigation menu--about-us">
                             <h2 id="block-aboutus-menu">About Us</h2>
@@ -42,7 +42,7 @@
             </div>
 
             <div class="col-sm-6 col-md-3">
-                <div class="footer-area fade">
+                <div class="footer-area fade in">
                     <div class="region region-footer-third">
                         <nav role="navigation" aria-labelledby="block-relatedlinks-menu" id="block-relatedlinks" class="block block-menu navigation menu--related-links">
                             <h2 id="block-relatedlinks-menu">Related Links</h2>
@@ -62,7 +62,7 @@
             </div>
 
             <div class="col-sm-6 col-md-3">
-                <div class="footer-area fade">
+                <div class="footer-area fade in">
                     <div class="region region-footer-fourth">
                         <div id="block-visitors" class="block block-visitors block-visitors-block">
                             <h2 class="title">Visitor Statistics</h2>
