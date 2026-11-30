@@ -1,20 +1,22 @@
 <?php
 
-use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+/*
+|--------------------------------------------------------------------------
+| Public Main Pages (Frontend First)
+|--------------------------------------------------------------------------
+| Using named routes exclusively so subdirectory deployments
+| (e.g. https://demo2.gov.mw/mofepd/public) resolve cleanly.
+*/
 
-Route::get('/dashboard', function () {
-    return view('dashboard');
-})->middleware(['auth', 'verified'])->name('dashboard');
+Route::view('/', 'pages.home')->name('home');
 
-Route::middleware('auth')->group(function () {
-    Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
-    Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
-    Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
-});
-
-require __DIR__.'/auth.php';
+// Placeholder views for the remaining top-level pages we will build next
+Route::view('/about', 'pages.home')->name('about');
+Route::view('/departments', 'pages.home')->name('departments');
+Route::view('/news', 'pages.home')->name('news');
+Route::view('/resources', 'pages.home')->name('resources');
+Route::view('/related-systems', 'pages.home')->name('systems');
+Route::view('/faqs', 'pages.home')->name('faqs');
+Route::view('/contact', 'pages.home')->name('contact');

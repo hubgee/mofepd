@@ -1,0 +1,302 @@
+/**
+ * Small bridge layer for the Laravel-rendered homepage.
+ * Preserves the original Drupal Startup Growth layout while replacing the
+ * JavaScript-dependent slider/carousel behaviour with lightweight CSS/Alpine.
+ */
+
+/* Full-width banner ------------------------------------------------------ */
+.banner,
+.banner-inside,
+.banner-area,
+#slideshow-fullwidth,
+#slideshow-fullwidth .rev_slider,
+#slideshow-fullwidth .rev_slider ul,
+#slideshow-fullwidth .rev_slider li {
+    height: 500px;
+}
+
+#slideshow-fullwidth .rev_slider {
+    position: relative;
+    overflow: hidden;
+}
+
+#slideshow-fullwidth .rev_slider ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#slideshow-fullwidth .rev_slider li {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 1s ease-in-out;
+}
+
+#slideshow-fullwidth .rev_slider li.is-active {
+    opacity: 1;
+    visibility: visible;
+    z-index: 2;
+}
+
+#slideshow-fullwidth .rev_slider li > img {
+    display: block;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+#slideshow-fullwidth .title-teaser-text {
+    position: absolute;
+    left: 20px;
+    bottom: 40px;
+    z-index: 5;
+    width: 430px;
+    max-width: calc(100% - 40px);
+}
+
+#slideshow-fullwidth .tp-bannertimer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 6;
+    height: 5px;
+    width: 100%;
+    background-color: #008000;
+}
+
+.slideshow-controls {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    z-index: 7;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.slideshow-controls button {
+    width: 13px;
+    height: 13px;
+    padding: 0;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    background-color: transparent;
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.slideshow-controls button:hover,
+.slideshow-controls button.is-active {
+    background-color: #fff;
+    opacity: 1;
+}
+
+/* Superfish-style dropdowns ---------------------------------------------- */
+#superfish-main > li {
+    position: relative;
+}
+
+#superfish-main ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 500;
+    min-width: 230px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+#superfish-main > li:hover > ul,
+#superfish-main > li:focus-within > ul,
+#superfish-main ul li:hover > ul,
+#superfish-main ul li:focus-within > ul {
+    display: block;
+}
+
+#superfish-main ul ul {
+    top: 0;
+    left: 100%;
+}
+
+#superfish-main ul li {
+    position: relative;
+}
+
+/* Main content refinements ------------------------------------------------ */
+.path-frontpage .node__links .statistics-counter {
+    color: #666;
+    font-size: 14px;
+}
+
+.sidebar-first .views-field-field-mt-banner-image-1 img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+}
+
+.sidebar-first .views-field-nothing {
+    display: block;
+    margin-top: 12px;
+    text-align: center;
+}
+
+.sidebar-first .views-field-nothing a {
+    color: #cc0000;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.downloadable-documents table {
+    margin: 0 0 15px;
+    font-size: 13px;
+}
+
+.downloadable-documents table th,
+.downloadable-documents table td {
+    padding: 7px 8px;
+}
+
+/* Departments ------------------------------------------------------------- */
+.region-highlighted .view-departments .views-row img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.region-highlighted .view-departments .views-row .views-field-title {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Related systems --------------------------------------------------------- */
+.related-system-title {
+    cursor: pointer;
+}
+
+.related-system-details {
+    border-top: 1px solid #dfdfdf;
+    padding: 5px 10px;
+    margin: 0 10px;
+}
+
+/* News -------------------------------------------------------------------- */
+.region-featured-top .views-row .views-field-field-image img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.region-featured-top .views-row .views-field-nothing {
+    color: #555;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+/* Partners ---------------------------------------------------------------- */
+.partners-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px 35px;
+    margin: 20px 0;
+}
+
+.partners-strip img {
+    height: 80px;
+    width: auto;
+    max-width: 180px;
+    object-fit: contain;
+}
+
+/* Footer / utility -------------------------------------------------------- */
+.footer h2.title,
+.footer nav h2 {
+    font-size: 24px !important;
+    line-height: 1.2 !important;
+    margin: 0 0 20px;
+}
+
+.footer .contact-info ul,
+.footer nav ul.menu,
+.block-visitors .item-list ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.footer .contact-info li {
+    margin: 0 0 14px;
+    line-height: 1.5;
+}
+
+.footer .contact-info i {
+    width: 22px;
+    color: #008000;
+}
+
+.block-visitors .item-list li {
+    margin: 0 0 6px;
+    font-size: 14px;
+}
+
+.poll .choice-title {
+    font-size: 14px;
+}
+
+.poll .bar {
+    width: 100%;
+    height: 8px;
+    background: #444;
+    margin: 3px 0;
+}
+
+.poll .bar .foreground {
+    height: 100%;
+    background: #008000;
+}
+
+.poll .percent,
+.poll .total {
+    font-size: 12px;
+    color: #a3a3a3;
+}
+
+@media (max-width: 991px) {
+    .banner,
+    .banner-inside,
+    .banner-area,
+    #slideshow-fullwidth,
+    #slideshow-fullwidth .rev_slider,
+    #slideshow-fullwidth .rev_slider ul,
+    #slideshow-fullwidth .rev_slider li,
+    #slideshow-fullwidth .rev_slider li > img {
+        height: 360px;
+    }
+
+    .slideshow-controls {
+        display: none;
+    }
+}
+
+@media (max-width: 767px) {
+    .banner,
+    .banner-inside,
+    .banner-area,
+    #slideshow-fullwidth,
+    #slideshow-fullwidth .rev_slider,
+    #slideshow-fullwidth .rev_slider ul,
+    #slideshow-fullwidth .rev_slider li,
+    #slideshow-fullwidth .rev_slider li > img {
+        height: 260px;
+    }
+
+    .partners-strip img {
+        height: 60px;
+    }
+}
