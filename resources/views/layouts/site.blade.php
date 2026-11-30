@@ -26,7 +26,7 @@
     <link rel="stylesheet" href="{{ asset('css/colors.css') }}">
     <link rel="stylesheet" href="{{ asset('css/site.css') }}">
 
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    @vite('resources/js/app.js')
 </head>
 <body class="layout-two-sidebars wide form-style-2 hff-42 pff-42 sff-16 slff-42 fixed-header-enabled parallax-active path-frontpage">
     <a href="#main-content" class="visually-hidden focusable">Skip to main content</a>

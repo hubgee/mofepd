@@ -36,28 +36,28 @@
             [
                 'title' => 'GOVERNMENT OF MALAWI GETS K4.4 BILLION FOR LILONGWE ROAD REHABILITATION EQUIPMENT FROM GOVERNMENT AND PEOPLE OF JAPAN',
                 'url' => route('news'),
-                'images' => [asset('images/content/large/2026-10/japan-road-equipment-1.jpeg'), asset('images/content/large/2026-10/japan-road-equipment-2.jpeg')],
+                'image' => asset('images/content/large/2026-10/japan-road-equipment-1.jpeg'),
                 'meta' => 'dbadmin | 30 Oct 2026<br>0 comments',
                 'body' => 'The Government of Japan has signed a financial agreement worth 400 million Japanese Yen, equivalent to US$2.7 million (K4.4 billion), with the…',
             ],
             [
                 'title' => 'Government welcomes €143 Million EU investment package',
                 'url' => route('news'),
-                'images' => [asset('images/content/large/2026-08/eu-investment.jpg')],
+                'image' => asset('images/content/large/2026-08/eu-investment.jpg'),
                 'meta' => 'dbadmin | 28 Aug 2026<br>0 comments',
                 'body' => 'Government has welcomed the European Union’s 2026 Annual Action Plan, which will provide a €143 million investment package to support Malawi’s…',
             ],
             [
                 'title' => 'GOVERNANCE TO ENABLE SERVICE DELIVERY GESD 2 P508024 ESCP for Negotiation',
                 'url' => route('news'),
-                'images' => [],
+                'image' => asset('images/content/large/2024-03/economic-planning.jpg'),
                 'meta' => 'dbadmin | 11 Mar 2026<br>0 comments',
                 'body' => 'Disclosure of Environmental Social Safeguards Documents for GESD 2.0 Project (P508024)<br>The Government of Malawi intends to continue its…',
             ],
             [
                 'title' => 'Minister of Finance Economic, Planning and Decentralization Engages Japanese Government Delegation to Strengthen Bilateral Cooperation at Capital Hill',
                 'url' => route('news'),
-                'images' => [asset('images/content/large/2026-02/minister-japan-delegation.jpeg')],
+                'image' => asset('images/content/large/2026-02/minister-japan-delegation.jpeg'),
                 'meta' => 'KKaipa | 11 Feb 2026<br>0 comments',
                 'body' => 'Lilongwe, February 11, 2026<br>Minister of Finance, Economic Planning and Decentralization, Honourable Joseph Mathyola Mwanamvekha, on…',
             ],
@@ -281,25 +281,27 @@
                                     <div class="views-element-container block block-views" id="block-views-block-news-block-1-2">
                                         <h2 class="title">News Highlights</h2>
                                         <div class="content">
-                                            <div class="view-content">
-                                                @foreach ($news as $article)
-                                                    <div class="col-md-3 col-sm-6 col-xsm-12 views-row">
-                                                        @if (count($article['images']) > 0)
+                                            <div class="view view-news">
+                                                <div class="view-content">
+                                                    @foreach ($news as $article)
+                                                        <div class="col-md-3 col-sm-6 col-xsm-12 views-row">
                                                             <span class="views-field views-field-field-image">
                                                                 <span class="field-content">
-                                                                    @foreach ($article['images'] as $image)
-                                                                        <a class="overlayed image-popup" href="{{ $article['url'] }}"><img src="{{ $image }}" width="750" height="500" alt="{{ $article['title'] }}" class="image-style-large"><span class="overlay"><i class="fa fa-plus"></i></span></a>@if (!$loop->last), @endif
-                                                                    @endforeach
+                                                                    <a class="overlayed image-popup" href="{{ $article['url'] }}">
+                                                                        <img src="{{ $article['image'] }}" width="750" height="500" alt="{{ $article['title'] }}" class="image-style-large">
+                                                                    </a>
                                                                 </span>
                                                             </span>
-                                                        @endif
-                                                        <span class="views-field views-field-title"><span class="field-content"><a href="{{ $article['url'] }}" hreflang="en">{{ $article['title'] }}</a></span></span>
-                                                        <div class="views-field views-field-nothing"><span class="field-content">{!! $article['meta'] !!}</span></div>
-                                                        <span class="views-field views-field-body"><span class="field-content"><p>{!! $article['body'] !!}</p></span></span>
-                                                    </div>
-                                                @endforeach
+                                                            <div class="news-card-content">
+                                                                <span class="views-field views-field-title"><span class="field-content"><a href="{{ $article['url'] }}" hreflang="en">{{ $article['title'] }}</a></span></span>
+                                                                <div class="views-field views-field-nothing"><span class="field-content">{!! $article['meta'] !!}</span></div>
+                                                                <span class="views-field views-field-body"><span class="field-content"><p>{!! $article['body'] !!}</p></span></span>
+                                                            </div>
+                                                        </div>
+                                                    @endforeach
+                                                </div>
+                                                <div class="more-link"><a href="{{ route('news') }}">More News</a></div>
                                             </div>
-                                            <div class="more-link"><a href="{{ route('news') }}">More News</a></div>
                                         </div>
                                     </div>
                                 </div>
