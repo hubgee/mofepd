@@ -64,10 +64,17 @@
                                                     <div property="schema:text" class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item">
 <p>Treasury comprises five divisions namely Economic Affairs, Revenue Policy, Debt &amp; Aid, Administration and Budget:</p>
 
-<ol>
-	<li>
-	<p><strong>Economic Affairs Division</strong><br />
-	The Economic Affairs Department (EAD) is the Government’s think tank responsible for policy analysis on a wide range of issues including: fiscal and monetary policies, financial sector reforms, public enterprise management and economic integration. It coordinates the preparation and monitoring of national budget, the monitoring and analysis of macroeconomic performance especially relating to fiscal and monetary policies, the regulation of financial institutions and the coordination of development of regional economic policies</p>
+<div class="treasury-divisions">
+    <div class="treasury-division">
+        <div class="division-header">
+            <h3 class="division-title">Economic Affairs Division</h3>
+            <button type="button" class="division-toggle" aria-expanded="false" aria-controls="division-1">
+                <span class="toggle-label">Show details</span>
+                <i class="fa fa-chevron-down" aria-hidden="true"></i>
+            </button>
+        </div>
+        <div class="division-body" id="division-1" hidden>
+<p>The Economic Affairs Department (EAD) is the Government’s think tank responsible for policy analysis on a wide range of issues including: fiscal and monetary policies, financial sector reforms, public enterprise management and economic integration. It coordinates the preparation and monitoring of national budget, the monitoring and analysis of macroeconomic performance especially relating to fiscal and monetary policies, the regulation of financial institutions and the coordination of development of regional economic policies</p>
 
 	<p>It is responsible for ensuring that policy advice is targeted at achieving the strategic objectives as spelled out in the Malawi Growth and Development Strategy (MGDS) namely creating wealth through sustainable economic growth and infrastructure development as means of achieving poverty reduction. The main purpose of the Department is to provide short to medium – term economic, fiscal and monetary policy services to the Minister of Finance and the Secretary to the Treasury (ST) in collaboration and consultation with relevant institutions and partners</p>
 
@@ -83,10 +90,18 @@
 		<li>Monitor the financial performance of public enterprises; and</li>
 		<li>Facilitating regional economic integration initiatives within Southern Africa Development Community (SADC), Common Market for Eastern and Southern Africa (COMESA), and African Union (AU).</li>
 	</ul>
-	</li>
-	<li>
-	<p><strong>Revenue Policy Division</strong><br />
-	The Revenue Policy Division was established in March 2006 with the responsibility of policy formulation and oversight as regards mobilization and management of Government revenue. Emanating from a Tax Policy Unit in the Economic Affairs Division, the division was formulated to expand its scope and emphasis from managing the mobilization of tax revenue to management of both tax and non-tax revenue due to the Government.<br />
+        </div>
+    </div>
+    <div class="treasury-division">
+        <div class="division-header">
+            <h3 class="division-title">Revenue Policy Division</h3>
+            <button type="button" class="division-toggle" aria-expanded="false" aria-controls="division-2">
+                <span class="toggle-label">Show details</span>
+                <i class="fa fa-chevron-down" aria-hidden="true"></i>
+            </button>
+        </div>
+        <div class="division-body" id="division-2" hidden>
+<p>The Revenue Policy Division was established in March 2006 with the responsibility of policy formulation and oversight as regards mobilization and management of Government revenue. Emanating from a Tax Policy Unit in the Economic Affairs Division, the division was formulated to expand its scope and emphasis from managing the mobilization of tax revenue to management of both tax and non-tax revenue due to the Government.<br />
 	<br />
 	The mandate of the Division is set out in Article 8 subsection (g), of the Public Finance Management Act, which gives responsibility to the Secretary to the Treasury of collecting revenue owing to the State. Under this mandate, the Division is to analyze and formulate policies for the efficient and effective collection and management of Government revenue.<br />
 	<br />
@@ -142,10 +157,18 @@
 		<li>Negotiations on tax related agreements, thus Avoidance of Double taxation Agreements and Investment Promotion and Protection Agreements,</li>
 		<li>Advising on tax and non-tax policy reforms.</li>
 	</ul>
-	</li>
-	<li>
-	<p><strong>Debt and Aid Management Division</strong><br />
-	The Debt and Aid Management Division (DAD) in the Ministry of Finance is the main agent of Government responsible for managing the foreign aid and public debt portfolios. The creation of DAD in 1997 brought under one umbrella all the debt and Aid management functions which were previously performed by various Government Departments and agencies such as the Accountant General, Ministry of Economic Planning and Development, Ministry of Finance, Ministry of Foreign Affairs and the Reserve Bank of Malawi. DAD comprises of four Units, three of which deal with various debt management functions from loan contraction, debt analysis and debt recording and payments.<br />
+        </div>
+    </div>
+    <div class="treasury-division">
+        <div class="division-header">
+            <h3 class="division-title">Debt and Aid Management Division</h3>
+            <button type="button" class="division-toggle" aria-expanded="false" aria-controls="division-3">
+                <span class="toggle-label">Show details</span>
+                <i class="fa fa-chevron-down" aria-hidden="true"></i>
+            </button>
+        </div>
+        <div class="division-body" id="division-3" hidden>
+<p>The Debt and Aid Management Division (DAD) in the Ministry of Finance is the main agent of Government responsible for managing the foreign aid and public debt portfolios. The creation of DAD in 1997 brought under one umbrella all the debt and Aid management functions which were previously performed by various Government Departments and agencies such as the Accountant General, Ministry of Economic Planning and Development, Ministry of Finance, Ministry of Foreign Affairs and the Reserve Bank of Malawi. DAD comprises of four Units, three of which deal with various debt management functions from loan contraction, debt analysis and debt recording and payments.<br />
 	<br />
 	The main functions of these DAD Units are outlined below:</p>
 
@@ -182,20 +205,36 @@
 	<p><br />
 	<em><strong>Development Assistance Coordination Unit (DACU)</strong></em><br />
 	The Development Assistance Coordination Unit was created in 2006 to lead the implementation of the agenda on Aid alignment and harmonization as per the Paris Declaration on Aid effectiveness. Specifically, the ACU will help strengthen coordination between Government and development partners and within Government Ministries and Departments on Aid Management issues. In accordance with the principles of the Paris Declaration, the central theme of the ACU will be to identify best practices in Aid coordination, define the roles of various actors in the Aid relationship and define the principles of donor funding, coordination, alignment of donor resources to the Malawi Growth and Development Strategy (MGDS)</p>
-	</li>
-	<li>
-	<p><strong>Administration Division</strong><br />
-	The purpose of this section is to provide administrative and office utility services to the ministry. To achieve the purpose the section carries out the following functions:</p>
+        </div>
+    </div>
+    <div class="treasury-division">
+        <div class="division-header">
+            <h3 class="division-title">Administration Division</h3>
+            <button type="button" class="division-toggle" aria-expanded="false" aria-controls="division-4">
+                <span class="toggle-label">Show details</span>
+                <i class="fa fa-chevron-down" aria-hidden="true"></i>
+            </button>
+        </div>
+        <div class="division-body" id="division-4" hidden>
+<p>The purpose of this section is to provide administrative and office utility services to the ministry. To achieve the purpose the section carries out the following functions:</p>
 
 	<ul>
 		<li>Provides office services and supplies;</li>
 		<li>Fleet management</li>
 		<li>Procurement, warehousing and distribution of stores and equipment for the Ministry’s needs.</li>
 	</ul>
-	</li>
-	<li>
-	<p><strong>Budget Division</strong><br />
-	The Budget Division manages the allocation of national resources sustainably. This is achieved through the management of the government national budget and the resource allocation to public sector institutions.</p>
+        </div>
+    </div>
+    <div class="treasury-division">
+        <div class="division-header">
+            <h3 class="division-title">Budget Division</h3>
+            <button type="button" class="division-toggle" aria-expanded="false" aria-controls="division-5">
+                <span class="toggle-label">Show details</span>
+                <i class="fa fa-chevron-down" aria-hidden="true"></i>
+            </button>
+        </div>
+        <div class="division-body" id="division-5" hidden>
+<p>The Budget Division manages the allocation of national resources sustainably. This is achieved through the management of the government national budget and the resource allocation to public sector institutions.</p>
 
 	<p><strong><em>Budget Planning Section</em></strong><br />
 	The Section provides professional advice and technical guidance on government expenditures. Specifically, the Section performs the following functions:</p>
@@ -229,8 +268,34 @@
 		<li>Physical monitoring of public projects and analysing implementation of the set targets; and</li>
 		<li>Assisting Ministries and Councils in the budget preparation process</li>
 	</ul>
-	</li>
-</ol>
+        </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.treasury-division').forEach(function (div) {
+        var btn = div.querySelector('.division-toggle');
+        var body = div.querySelector('.division-body');
+        var label = btn.querySelector('.toggle-label');
+        var icon = btn.querySelector('i');
+        btn.addEventListener('click', function () {
+            var open = body.hasAttribute('hidden');
+            if (open) {
+                body.removeAttribute('hidden');
+                btn.setAttribute('aria-expanded', 'true');
+                if (label) label.textContent = 'Hide details';
+                if (icon) { icon.classList.remove('fa-chevron-down'); icon.classList.add('fa-chevron-up'); }
+            } else {
+                body.setAttribute('hidden', '');
+                btn.setAttribute('aria-expanded', 'false');
+                if (label) label.textContent = 'Show details';
+                if (icon) { icon.classList.remove('fa-chevron-up'); icon.classList.add('fa-chevron-down'); }
+            }
+        });
+    });
+});
+</script>
 
                                                     </div>
                                                     <div class="node__links">

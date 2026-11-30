@@ -108,9 +108,9 @@
                                                             <span class="sf-depth-1 menuparent nolink">Departments</span>
                                                             <ul>
                                                                 <li class="sf-depth-2 sf-no-children"><a href="{{ route('departments.treasury') }}" class="sf-depth-2">Treasury</a></li>
-                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('departments') }}#epd" class="sf-depth-2">Economic Planning and Decentralization</a></li>
-                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('departments') }}#accountant-general" class="sf-depth-2">Accountant General</a></li>
-                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('departments') }}#nso" class="sf-depth-2">National Statistical Office</a></li>
+                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('departments.economic-planning-and-decentralization') }}" class="sf-depth-2">Economic Planning and Decentralization</a></li>
+                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('departments.accountant-general') }}" class="sf-depth-2">Accountant General</a></li>
+                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('departments.national-statistical-office') }}" class="sf-depth-2">National Statistical Office</a></li>
                                                             </ul>
                                                         </li>
                                                         <li class="sf-depth-1 sf-no-children"><a href="{{ route('news') }}" class="sf-depth-1">News</a></li>

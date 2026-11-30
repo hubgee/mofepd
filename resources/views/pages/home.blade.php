@@ -20,9 +20,9 @@
 
         $departments = [
             ['name' => 'Treasury', 'url' => route('departments.treasury'), 'image' => asset('images/content/large/2024-03/treasury.jpg'), 'body' => '<p>Treasury comprises five divisions namely Economic Affairs, Revenue Policy, Debt &amp; Aid, Administration and Budget:</p><ol><li>…</li></ol>'],
-            ['name' => 'Economic Planning and Decentralization', 'url' => route('departments') . '#epd', 'image' => asset('images/content/large/2024-03/economic-planning.jpg'), 'body' => '<p><strong>Monitoring and Evaluation</strong><br>The Monitoring and Evaluation Division is mandated to monitor and evaluate projects and…</p>'],
-            ['name' => 'Accountant General', 'url' => route('departments') . '#accountant-general', 'image' => asset('images/content/large/2024-03/accountant-general.jpg'), 'body' => '<p><strong>Core Values</strong></p><ul><li>Excellent customer care</li><li>Efficiency and Effectiveness</li><li>Team work</li><li>…</li></ul>'],
-            ['name' => 'National Statistical Office', 'url' => route('departments') . '#nso', 'image' => asset('images/content/large/2024-03/national-statistical-office.jpg'), 'body' => '<p>The <a href="http://www.nsomalawi.mw" target="_blank" rel="noopener">National Statistical Office</a> operates under the Statistics Act of 2013 as the main…</p>'],
+            ['name' => 'Economic Planning and Decentralization', 'url' => route('departments.economic-planning-and-decentralization'), 'image' => asset('images/content/large/2024-03/economic-planning.jpg'), 'body' => '<p><strong>Monitoring and Evaluation</strong><br>The Monitoring and Evaluation Division is mandated to monitor and evaluate projects and…</p>'],
+            ['name' => 'Accountant General', 'url' => route('departments.accountant-general'), 'image' => asset('images/content/large/2024-03/accountant-general.jpg'), 'body' => '<p><strong>Core Values</strong></p><ul><li>Excellent customer care</li><li>Efficiency and Effectiveness</li><li>Team work</li><li>…</li></ul>'],
+            ['name' => 'National Statistical Office', 'url' => route('departments.national-statistical-office'), 'image' => asset('images/content/large/2024-03/national-statistical-office.jpg'), 'body' => '<p>The <a href="http://www.nsomalawi.mw" target="_blank" rel="noopener">National Statistical Office</a> operates under the Statistics Act of 2013 as the main…</p>'],
         ];
 
         $relatedSystems = [

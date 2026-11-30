@@ -89,7 +89,8 @@
 }
 
 .department-banner {
-    height: 300px;
+    height: 350px !important;
+    overflow: visible;
 }
 
 .department-hero {
@@ -773,5 +774,204 @@
 
     .partners-strip img {
         height: 60px;
+    }
+}
+
+/* Treasury divisions accordion */
+.treasury-divisions {
+    margin-top: 0.5em;
+}
+
+.treasury-division {
+    border: 1px solid #e3e3e3;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    background: #fff;
+    overflow: hidden;
+}
+
+.treasury-division .division-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 16px;
+    background: #f7f7f7;
+}
+
+.treasury-division .division-title {
+    margin: 0;
+    font-size: 1.05em;
+    font-weight: 700;
+    color: #1f3864;
+}
+
+.treasury-division .division-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border: 1px solid #1f3864;
+    background: #1f3864;
+    color: #fff;
+    border-radius: 3px;
+    font-size: 0.85em;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.treasury-division .division-toggle:hover {
+    background: #162a4d;
+    border-color: #162a4d;
+}
+
+.treasury-division .division-body {
+    padding: 16px;
+    border-top: 1px solid #e3e3e3;
+}
+
+/* Better text layout for full text */
+.field__item,
+.division-body {
+    line-height: 1.7;
+    color: #333;
+}
+
+.field__item p,
+.division-body p {
+    margin: 0 0 1em;
+    line-height: 1.75;
+}
+
+.division-body ul,
+.division-body ol {
+    margin: 0 0 1em 1.4em;
+    padding: 0;
+}
+
+.division-body li {
+    margin-bottom: 0.35em;
+    line-height: 1.65;
+}
+
+.division-body strong,
+.division-body em {
+    color: #1f3864;
+}
+
+.treasury-division .division-body[hidden] {
+    display: none;
+}
+
+/* Accountant General layout */
+.ag-vm-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 0 0 1.5em;
+}
+
+.ag-vm-card {
+    border: 1px solid #e3e3e3;
+    border-left: 4px solid #1f3864;
+    border-radius: 4px;
+    padding: 14px 16px;
+    background: #f7f9fc;
+}
+
+.ag-vm-card h3 {
+    margin: 0 0 8px;
+    font-size: 1.05em;
+    color: #1f3864;
+}
+
+.ag-vm-card p {
+    margin: 0;
+    line-height: 1.7;
+}
+
+.ag-two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 24px;
+    margin: 0 0 1.2em;
+}
+
+.ag-two-col ul {
+    margin: 0;
+    padding-left: 1.2em;
+}
+
+.ag-division {
+    border: 1px solid #e3e3e3;
+    border-radius: 4px;
+    margin: 1.2em 0;
+    background: #fff;
+    overflow: hidden;
+}
+
+.ag-division .division-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 16px;
+    background: #f7f7f7;
+}
+
+.ag-division .division-title {
+    margin: 0;
+    font-size: 1.05em;
+    font-weight: 700;
+    color: #1f3864;
+}
+
+.ag-division .division-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border: 1px solid #1f3864;
+    background: #1f3864;
+    color: #fff;
+    border-radius: 3px;
+    font-size: 0.85em;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.ag-division .division-toggle:hover {
+    background: #162a4d;
+    border-color: #162a4d;
+}
+
+.ag-division .division-body {
+    padding: 16px;
+    border-top: 1px solid #e3e3e3;
+}
+
+.ag-division .division-body[hidden] {
+    display: none;
+}
+
+/* side-by-side dropdowns on Accountant General */
+.ag-dropdown-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 1.2em 0;
+    align-items: start;
+}
+
+@media (max-width: 768px) {
+    .ag-dropdown-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .ag-vm-grid,
+    .ag-two-col {
+        grid-template-columns: 1fr;
     }
 }

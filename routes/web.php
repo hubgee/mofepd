@@ -23,3 +23,6 @@ Route::view('/faqs', 'pages.home')->name('faqs');
 Route::view('/contact', 'pages.home')->name('contact');
 
 Route::get('/departments/treasury', [DepartmentController::class, 'treasury'])->name('departments.treasury');
+Route::get('/departments/economic-planning-and-decentralization', [DepartmentController::class, 'economicPlanningAndDecentralization'])->name('departments.economic-planning-and-decentralization');
+Route::get('/departments/accountant-general', [DepartmentController::class, 'accountantGeneral'])->name('departments.accountant-general');
+Route::get('/departments/national-statistical-office', [DepartmentController::class, 'nationalStatisticalOffice'])->name('departments.national-statistical-office');
