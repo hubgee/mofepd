@@ -1053,6 +1053,7 @@
 
 .news-grid .news-card-link {
     display: flex;
+    flex-direction: column;
     height: 100%;
     text-decoration: none;
     color: inherit;
@@ -1060,8 +1061,9 @@
 
 .news-grid .news-card-media {
     position: relative;
-    flex: 0 0 96px;
-    min-height: 160px;
+    width: 100%;
+    flex: none;
+    aspect-ratio: 3 / 2;
     background: #f2f2f2;
     display: flex;
     align-items: center;
@@ -1079,7 +1081,7 @@
 }
 
 .news-card-media .fa {
-    font-size: 30px;
+    font-size: 44px;
     color: #102a72;
 }
 
