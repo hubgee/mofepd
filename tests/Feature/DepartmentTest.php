@@ -32,8 +32,8 @@ class DepartmentTest extends TestCase
 
         $response->assertOk();
         $response->assertSee('Accountant General', false);
-        $response->assertSee('Vision', false);
-        $response->assertSee('Mission', false);
+        $response->assertSee('VISION', false);
+        $response->assertSee('MISSION', false);
         $response->assertSee('id="sidebar-second"', false);
     }
 
