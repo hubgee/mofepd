@@ -58,7 +58,7 @@
                                                     <div property="schema:text" class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item">
 <div class="ag-section">
     <style>
-        .ag-dropdown-buttons { display: flex !important; flex-direction: row !important; gap: 12px; margin: 0 0 30px; flex-wrap: wrap; }
+        .ag-dropdown-buttons { display: flex !important; flex-direction: row !important; gap: 28px; margin: 0 0 30px; flex-wrap: wrap; }
         .ag-dropdown-btn { width: 230px !important; height: 52px; }
         @media (max-width: 768px) {
             .ag-dropdown-buttons { flex-direction: column !important; }

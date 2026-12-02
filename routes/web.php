@@ -16,7 +16,7 @@ Route::view('/', 'pages.home')->name('home');
 // Placeholder views for the remaining top-level pages we will build next
 Route::view('/about', 'pages.home')->name('about');
 Route::view('/departments', 'pages.home')->name('departments');
-Route::view('/news', 'pages.home')->name('news');
+Route::view('/news', 'pages.news')->name('news');
 Route::view('/resources', 'pages.home')->name('resources');
 Route::view('/related-systems', 'pages.home')->name('systems');
 Route::view('/faqs', 'pages.home')->name('faqs');
