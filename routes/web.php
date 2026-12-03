@@ -17,7 +17,7 @@ Route::view('/', 'pages.home')->name('home');
 Route::view('/about', 'pages.home')->name('about');
 Route::view('/departments', 'pages.home')->name('departments');
 Route::view('/news', 'pages.news')->name('news');
-Route::view('/resources', 'pages.home')->name('resources');
+Route::view('/resources', 'pages.resources')->name('resources');
 Route::view('/related-systems', 'pages.home')->name('systems');
 Route::view('/faqs', 'pages.home')->name('faqs');
 Route::view('/contact', 'pages.home')->name('contact');

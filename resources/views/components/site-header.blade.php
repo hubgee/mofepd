@@ -120,7 +120,7 @@
                                                                 <li class="sf-depth-2 menuparent">
                                                                     <span class="sf-depth-2 menuparent nolink">Strategic Documents</span>
                                                                     <ul>
-                                                                        <li class="sf-depth-3 menuparent"><a href="{{ route('resources') }}" class="sf-depth-3 menuparent">MoFEA Strategic Documents</a></li>
+                                                                        <li class="sf-depth-3 menuparent"><a href="{{ route('resources', ['category' => 'strategic-documents']) }}" class="sf-depth-3 menuparent">MoFEA Strategic Documents</a></li>
                                                                         <li class="sf-depth-3 sf-no-children"><a href="{{ route('resources') }}" class="sf-depth-3">PFM Rolling Plans</a></li>
                                                                     </ul>
                                                                 </li>
