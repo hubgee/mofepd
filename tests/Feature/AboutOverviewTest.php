@@ -29,9 +29,7 @@ class AboutOverviewTest extends TestCase
         $response->assertSee('Our mission is to provide socio-economic policies', false);
         $response->assertSee('GOVERNMENT OF MALAWI GETS K4.4 BILLION FOR LILONGWE ROAD REHABILITATION EQUIPMENT FROM GOVERNMENT AND PEOPLE OF JAPAN', false);
         $response->assertSee('More News', false);
-        $response->assertSee('Opinion Polls', false);
-        $response->assertSee('Total votes: 0', false);
-        $response->assertSee('More Polls', false);
+        $this->assertSame(1, substr_count($response->getContent(), 'id="block-views-block-poll-list-block-1"'));
     }
 
     public function test_the_overview_page_renders_the_partners_carousel(): void

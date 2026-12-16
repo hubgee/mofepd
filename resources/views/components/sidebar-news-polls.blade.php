@@ -33,7 +33,7 @@
     ];
 @endphp
 
-{{-- Latest news + opinion poll blocks shared by the About Us pages. --}}
+{{-- Latest news block shared by the About Us pages. --}}
 <div id="block-views-block-sidebar-latest-news-and-events-block-1" class="views-element-container block block-views">
     <h2 class="title">News</h2>
     <div class="content">
@@ -57,36 +57,6 @@
                 @endforeach
             </div>
             <div class="more-link"><a href="{{ route('news') }}">More News</a></div>
-        </div>
-    </div>
-</div>
-
-<div id="block-views-block-poll-list-block-1" class="views-element-container block block-views">
-    <h2 class="title">Opinion Polls</h2>
-    <div class="content">
-        <div class="view view-poll-list view-id-poll_list view-display-id-block_1">
-            <div class="view-content">
-                <div class="views-row">
-                    <div class="poll-view teaser">
-                        <div class="poll">
-                            <h3 class="poll-question">Poll 2</h3>
-                            <dl>
-                                @foreach (['Choice 1', 'Choice 2', 'Choice 3'] as $choice)
-                                    <dt class="choice-title not-current-selection">{{ $choice }}</dt>
-                                    <dd class="choice-result not-current-selection">
-                                        <div class="bar" data-max="0" data-min="0" data-choice="{{ $choice }}" data-value="0">
-                                            <div style="width: 0%" class="foreground"></div>
-                                        </div>
-                                        <div class="percent">0% (0 votes)</div>
-                                    </dd>
-                                @endforeach
-                            </dl>
-                            <div class="total">Total votes: 0</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="more-link"><a href="{{ route('faqs') }}">More Polls</a></div>
         </div>
     </div>
 </div>

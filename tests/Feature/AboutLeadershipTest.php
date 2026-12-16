@@ -43,8 +43,7 @@ class AboutLeadershipTest extends TestCase
         $response->assertOk();
         $response->assertSee('GOVERNMENT OF MALAWI GETS K4.4 BILLION FOR LILONGWE ROAD REHABILITATION EQUIPMENT FROM GOVERNMENT AND PEOPLE OF JAPAN', false);
         $response->assertSee('More News', false);
-        $response->assertSee('Opinion Polls', false);
-        $response->assertSee('More Polls', false);
+        $this->assertSame(1, substr_count($content, 'id="block-views-block-poll-list-block-1"'));
         $response->assertSee('<h2 class="title">Partners</h2>', false);
         $this->assertSame(1, substr_count($content, 'class="partners-strip"'));
     }

@@ -438,8 +438,8 @@
 #featured-top .view-news .views-row .views-field-body .field-content {
     margin: 0 !important;
     color: #555555;
-    font-size: 14px !important;
-    line-height: 1.6;
+    font-size: 15px !important;
+    line-height: 1.75;
 }
 
 #featured-top .view-news .views-row .views-field-body p {
@@ -596,8 +596,8 @@
     display: block;
     margin: 0;
     color: #555;
-    font-size: 13px;
-    line-height: 1.5;
+    font-size: 15px;
+    line-height: 1.75;
 }
 
 #sidebar-second .view-sidebar-latest-news-and-events .more-link {
@@ -1125,8 +1125,8 @@
 
 .news-grid .news-card-excerpt {
     margin: 0;
-    font-size: 13px;
-    line-height: 1.5;
+    font-size: 15px;
+    line-height: 1.75;
     color: #555;
     display: -webkit-box;
     -webkit-line-clamp: 4;
@@ -1748,7 +1748,8 @@
 
 #related-systems .view-related-systems .views-row p {
     color: #555 !important;
-    font-size: 16px !important;
+    font-size: 15px !important;
+    line-height: 1.75;
     margin: 0;
 }
 
@@ -1784,8 +1785,8 @@
     max-width: 860px;
     margin: 0 auto;
     text-align: justify;
-    font-size: 16px;
-    line-height: 1.85;
+    font-size: 15px;
+    line-height: 1.75;
     color: #333;
 }
 
@@ -1819,8 +1820,8 @@
     max-width: 1040px;
     margin: 0 auto;
     color: #333;
-    font-size: 14px;
-    line-height: 1.55;
+    font-size: 15px;
+    line-height: 1.75;
 }
 
 .service-charter-table-wrapper {
@@ -1974,7 +1975,10 @@
 
 .about-overview-mission-vision .views-field-body p,
 .about-overview-body p,
-.about-overview-body li {
+.about-overview-body li,
+.main-content .field--name-body p,
+.main-content .field--name-body li,
+.main-content .views-field-nothing-1 p {
     font-size: 15px;
     line-height: 1.75;
 }
