@@ -22,6 +22,8 @@ Route::view('/news', 'pages.news')->name('news');
 Route::view('/resources', 'pages.resources')->name('resources');
 Route::redirect('/related-systems', '/about-us/related-systems', 301)->name('systems');
 Route::view('/about-us/related-systems', 'pages.about.related-systems')->name('about.related-systems');
+Route::view('/about-us/disclaimer', 'pages.about.disclaimer')->name('about.disclaimer');
+Route::view('/about-us/privacy-policy', 'pages.about.privacy-policy')->name('about.privacy-policy');
 Route::view('/faqs', 'pages.home')->name('faqs');
 Route::view('/contact', 'pages.home')->name('contact');
 

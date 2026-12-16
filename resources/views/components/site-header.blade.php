@@ -1,5 +1,18 @@
 {{-- Site header: utility bar, branding, search and navigation. --}}
 <div id="header-container" class="header-container white-region">
+    <div id="header-utility" class="clearfix header-utility">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <nav class="header-utility-links" aria-label="Legal links">
+                        <a href="{{ route('about.disclaimer') }}">Disclaimer</a>
+                        <a href="{{ route('about.privacy-policy') }}">Privacy Policy</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <div id="header-top" class="clearfix header-top">
         <div class="container">
             <div id="header-top-inside" class="clearfix header-top-inside">
@@ -97,11 +110,7 @@
                                                                 <li class="sf-depth-2 sf-no-children"><a href="{{ route('about') }}#partners" class="sf-depth-2">Partners</a></li>
                                                                 <li class="sf-depth-2 sf-no-children"><a href="{{ route('about.related-systems') }}" class="sf-depth-2">Related Systems</a></li>
                                                                 <li class="sf-depth-2 sf-no-children"><a href="{{ route('faqs') }}" class="sf-depth-2">Opinion Polls</a></li>
-                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('faqs') }}" class="sf-depth-2">Frequently Asked Questions</a></li>
                                                                 <li class="sf-depth-2 sf-no-children"><a href="{{ route('resources') }}?archive=1" class="sf-depth-2">Archives</a></li>
-                                                                <li class="sf-depth-2 sf-no-children"><a href="#" class="sf-depth-2">Disclaimer</a></li>
-                                                                <li class="sf-depth-2 sf-no-children"><a href="#" class="sf-depth-2">Privacy Policy</a></li>
-                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('contact') }}" class="sf-depth-2">Contact Us</a></li>
                                                             </ul>
                                                         </li>
                                                         <li class="sf-depth-1 menuparent">

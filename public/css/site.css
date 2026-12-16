@@ -1663,3 +1663,65 @@
     font-size: 16px !important;
     margin: 0;
 }
+
+/* Top utility bar + policy pages ------------------------------------------ */
+#header-utility {
+    background-color: #f2f2f2;
+    border-bottom: 1px solid #d9d9d9;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+#header-utility .header-utility-links {
+    padding: 6px 0;
+    text-align: right;
+    line-height: 1.4;
+}
+
+#header-utility .header-utility-links a {
+    display: inline-block;
+    margin-left: 18px;
+    color: #008000;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+#header-utility .header-utility-links a:hover,
+#header-utility .header-utility-links a:focus {
+    color: #006400;
+    text-decoration: underline;
+}
+
+.policy-document {
+    max-width: 860px;
+    margin: 0 auto;
+    text-align: justify;
+    font-size: 16px;
+    line-height: 1.85;
+    color: #333;
+}
+
+.policy-document p {
+    margin: 0 0 22px;
+}
+
+.policy-document strong {
+    color: #111;
+}
+
+@media (max-width: 767px) {
+    #header-utility .header-utility-links {
+        text-align: center;
+        padding: 8px 0;
+    }
+
+    #header-utility .header-utility-links a {
+        margin: 0 10px;
+    }
+
+    .policy-document {
+        text-align: left;
+        font-size: 15px;
+        line-height: 1.75;
+    }
+}
