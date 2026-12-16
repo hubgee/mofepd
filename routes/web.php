@@ -14,11 +14,14 @@ use Illuminate\Support\Facades\Route;
 Route::view('/', 'pages.home')->name('home');
 
 // Placeholder views for the remaining top-level pages we will build next
-Route::view('/about', 'pages.home')->name('about');
+Route::redirect('/about', '/about-us/overview', 301)->name('about');
+Route::view('/about-us/overview', 'pages.about.overview')->name('about.overview');
+Route::view('/about-us/leadership', 'pages.about.leadership')->name('about.leadership');
 Route::view('/departments', 'pages.home')->name('departments');
 Route::view('/news', 'pages.news')->name('news');
 Route::view('/resources', 'pages.resources')->name('resources');
-Route::view('/related-systems', 'pages.home')->name('systems');
+Route::redirect('/related-systems', '/about-us/related-systems', 301)->name('systems');
+Route::view('/about-us/related-systems', 'pages.about.related-systems')->name('about.related-systems');
 Route::view('/faqs', 'pages.home')->name('faqs');
 Route::view('/contact', 'pages.home')->name('contact');
 

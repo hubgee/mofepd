@@ -30,8 +30,8 @@
                         <nav role="navigation" aria-labelledby="block-aboutus-menu" id="block-aboutus" class="block block-menu navigation menu--about-us">
                             <h2 id="block-aboutus-menu">About Us</h2>
                             <ul class="clearfix menu">
-                                <li class="menu-item"><a href="{{ route('about') }}#overview">Overview</a></li>
-                                <li class="menu-item"><a href="{{ route('about') }}#leadership">Leadership</a></li>
+                                <li class="menu-item"><a href="{{ route('about.overview') }}">Overview</a></li>
+                                <li class="menu-item"><a href="{{ route('about.leadership') }}">Leadership</a></li>
                                 <li class="menu-item"><a href="{{ route('about') }}#service-charter">Service Charter</a></li>
                                 <li class="menu-item"><a href="{{ route('about') }}#partners">Partners</a></li>
                                 <li class="menu-item"><a href="{{ route('faqs') }}">Frequently Asked Questions</a></li>

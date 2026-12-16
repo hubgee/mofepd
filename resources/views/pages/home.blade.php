@@ -7,7 +7,7 @@
         $slides = [
             ['title' => 'Malawi Parliament', 'alt' => 'Malawi Parliament', 'image' => asset('images/content/2024-03/malawi-parliament.png'), 'description' => 'Malawi Parliament is the supreme legislative body in Malawi', 'url' => route('resources')],
             ['title' => 'Malawi Economy', 'alt' => 'Malawi maize production', 'image' => asset('images/content/2024-03/malawi-maize.jpg'), 'description' => "Malawi's economy largely depends on agriculture which accounts for 1⁄3 of the country's GDP and 80% of export revenue", 'url' => route('resources')],
-            ['title' => 'Ministry Headquarters', 'alt' => 'Ministry Headquarters', 'image' => asset('images/content/2024-03/ministry-headquarters.jpg'), 'description' => 'Located at Capital Hill, the Ministry Headquarters provides leadership for the whole Ministry', 'url' => route('about')],
+            ['title' => 'Ministry Headquarters', 'alt' => 'Ministry Headquarters', 'image' => asset('images/content/2024-03/ministry-headquarters.jpg'), 'description' => 'Located at Capital Hill, the Ministry Headquarters provides leadership for the whole Ministry', 'url' => route('about.overview')],
         ];
 
         $latestResources = [
@@ -124,13 +124,13 @@
                                                 <div class="col-md-12 col-sm-12 col-xsm-12 views-row">
                                                     <div class="views-field views-field-field-mt-banner-image-1">
                                                         <div class="field-content">
-                                                            <a href="{{ route('about') }}#leadership" hreflang="en">
+                                                            <a href="{{ route('about.leadership') }}" hreflang="en">
                                                                 <img src="{{ asset('images/content/large-portrait/2025-10/minister-joseph-mwanamvekha.jpeg') }}" width="450" height="400" alt="Hon. Joseph Mwanamvekha" title="Minister of Finance, Economic Planning and Decentralization" class="image-style-large-portrait">
                                                             </a>
                                                         </div>
                                                     </div>
                                                     <div class="views-field views-field-nothing">
-                                                        <span class="field-content"><a href="{{ route('about') }}#leadership" hreflang="en">Hon. Joseph Mwanamvekha</a><br>Minister of Finance Economic Planning and Decentralization</span>
+                                                        <span class="field-content"><a href="{{ route('about.leadership') }}" hreflang="en">Hon. Joseph Mwanamvekha</a><br>Minister of Finance Economic Planning and Decentralization</span>
                                                     </div>
                                                 </div>
                                             </div>
@@ -322,14 +322,7 @@
                                     <div class="views-element-container block block-views" id="block-views-block-partners-block-1">
                                         <h2 class="title">Partners</h2>
                                         <div class="content">
-<div class="partners-strip-wrap">
-    <div class="partners-strip" id="partnersStrip">
-        @foreach ($partners as $partner)
-            <div><a href="{{ $partner['url'] }}" target="_blank" rel="noopener"><img src="{{ $partner['image'] }}" alt="{{ $partner['name'] }}"></a></div>
-        @endforeach
-    </div>
-    <div class="partners-dots" id="partnersDots"></div>
-</div>
+                                            <x-partners-strip :partners="$partners" />
                                         </div>
                                     </div>
                                 </div>
@@ -340,35 +333,5 @@
             </div>
         </div>
     </div>
-<script>
-(function () {
-    var strip = document.getElementById('partnersStrip');
-    var dots = document.getElementById('partnersDots');
-    if (!strip || !dots) return;
-    function buildDots() {
-        dots.innerHTML = '';
-        var items = strip.children.length;
-        var perView = Math.max(1, Math.floor(strip.clientWidth / 200));
-        var pages = Math.ceil(items / perView);
-        for (var i = 0; i < pages; i++) {
-            var b = document.createElement('button');
-            b.className = 'dot' + (i === 0 ? ' active' : '');
-            b.type = 'button';
-            b.addEventListener('click', function (idx) {
-                return function () {
-                    strip.scrollTo({ left: idx * strip.clientWidth, behavior: 'smooth' });
-                };
-            }(i));
-            dots.appendChild(b);
-        }
-    }
-    buildDots();
-    window.addEventListener('resize', buildDots);
-    strip.addEventListener('scroll', function () {
-        var idx = Math.round(strip.scrollLeft / strip.clientWidth);
-        dots.querySelectorAll('.dot').forEach(function (d, i) { d.classList.toggle('active', i === idx); });
-    });
-})();
-</script>
 @endsection
  
