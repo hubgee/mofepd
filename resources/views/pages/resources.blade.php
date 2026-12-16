@@ -181,31 +181,6 @@
                                     </li>
                                 @endforeach
                             </ul>
-
-                            @if (count($years) > 0)
-                                <div class="res-year-filter">
-                                    <h3 class="res-year-filter-title">Filter by year</h3>
-                                    <div class="res-year-chips" aria-label="Filter by year">
-                                        <a
-                                            href="{{ route('resources', array_filter(['category' => $activeSlug, 'q' => $search !== '' ? $search : null])) }}"
-                                            class="res-year-chip {{ $activeYear === '' ? 'active' : '' }}"
-                                            @if ($activeYear === '') aria-current="true" @endif
-                                        >
-                                            <span>All</span>
-                                        </a>
-                                        @foreach ($years as $year => $count)
-                                            <a
-                                                href="{{ route('resources', array_filter(['category' => $activeSlug, 'year' => $year, 'q' => $search !== '' ? $search : null])) }}"
-                                                class="res-year-chip {{ $activeYear === (string) $year ? 'active' : '' }}"
-                                                @if ($activeYear === (string) $year) aria-current="true" @endif
-                                            >
-                                                <span>{{ $year }}</span>
-                                                <span class="res-year-chip-count">{{ $count }}</span>
-                                            </a>
-                                        @endforeach
-                                    </div>
-                                </div>
-                            @endif
                         </div>
                     </aside>
 
@@ -234,6 +209,29 @@
                         </form>
 
                         @if (count($years) > 0)
+                            <div class="res-year-filter">
+                                <h3 class="res-year-filter-title">Filter by year</h3>
+                                <div class="res-year-chips" aria-label="Filter by year">
+                                    <a
+                                        href="{{ route('resources', array_filter(['category' => $activeSlug, 'q' => $search !== '' ? $search : null])) }}"
+                                        class="res-year-chip {{ $activeYear === '' ? 'active' : '' }}"
+                                        @if ($activeYear === '') aria-current="true" @endif
+                                    >
+                                        <span>All</span>
+                                    </a>
+                                    @foreach ($years as $year => $count)
+                                        <a
+                                            href="{{ route('resources', array_filter(['category' => $activeSlug, 'year' => $year, 'q' => $search !== '' ? $search : null])) }}"
+                                            class="res-year-chip {{ $activeYear === (string) $year ? 'active' : '' }}"
+                                            @if ($activeYear === (string) $year) aria-current="true" @endif
+                                        >
+                                            <span>{{ $year }}</span>
+                                            <span class="res-year-chip-count">{{ $count }}</span>
+                                        </a>
+                                    @endforeach
+                                </div>
+                            </div>
+
                             <p class="res-results-summary">
                                 Showing {{ count($documents) }} of {{ $filteredTotal }} document{{ $filteredTotal === 1 ? '' : 's' }}
                                 @if ($activeYear !== '')

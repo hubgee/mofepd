@@ -51,6 +51,23 @@
                                     </div>
                                 </div>
 
+                                <div id="block-views-block-mission-and-vision-block-1" class="views-element-container block block-views about-overview-mission-vision">
+                                    <div class="content">
+                                        <div class="row view-promoted-items view view-mission-and-vision view-id-mission_and_vision view-display-id-block_1">
+                                            <div class="view-content">
+                                                <div class="col-md-12 col-sm-12 col-xsm-12 views-row">
+                                                    <div class="views-field views-field-title"><h2 class="field-content">Vision</h2></div>
+                                                    <div class="views-field views-field-body"><div class="field-content"><p>Our vision is to achieve sustainable high economic growth, macroeconomic stability and sound financial management for socio-economic development; and provide reliable statistics.</p></div></div>
+                                                </div>
+                                                <div class="col-md-12 col-sm-12 col-xsm-12 views-row">
+                                                    <div class="views-field views-field-title"><h2 class="field-content">Mission</h2></div>
+                                                    <div class="views-field views-field-body"><div class="field-content"><p>Our mission is to provide socio-economic policies based on high quality and timely statistics; mobilize and prudently manage public financial and material resources in order to achieve sustainable economic growth and development.</p></div></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
                                 <div id="block-startupgrowth-content" class="block block-system block-system-main-block">
                                     <div class="content">
                                         <article about="/about-us/overview" typeof="schema:WebPage" class="node node--type-page node--view-mode-full clearfix">
@@ -60,7 +77,7 @@
                                                         <span property="schema:name" content="Overview" class="rdf-meta hidden"></span>
                                                     </header>
 
-                                                    <div property="schema:text" class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item">
+                                                    <div property="schema:text" class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item about-overview-body">
                                                         <p>The mandate of the Ministry of Finance Economic Planning and Decentralization is to formulate economic and fiscal policies that seek to manage government financial and material resources and provide strategic guidance on economic and development planning based on accurate and reliable statistics for attainment of socio-economic development</p>
 
                                                         <p>The Ministry headquarters provides leadership for the whole Ministry and is headed by the Secretary to the Treasury</p>
@@ -99,23 +116,6 @@
                     <aside class="col-md-4">
                         <section id="sidebar-second" class="sidebar sidebar-second clearfix fade in">
                             <div class="region region-sidebar-second">
-                                <div id="block-views-block-mission-and-vision-block-1" class="views-element-container block block-views">
-                                    <div class="content">
-                                        <div class="row view-promoted-items view view-mission-and-vision view-id-mission_and_vision view-display-id-block_1">
-                                            <div class="view-content">
-                                                <div class="col-md-12 col-sm-12 col-xsm-12 views-row">
-                                                    <div class="views-field views-field-title"><h2 class="field-content">Vision</h2></div>
-                                                    <div class="views-field views-field-body"><div class="field-content"><p>Our vision is to achieve sustainable high economic growth, macroeconomic stability and sound financial management for socio-economic development; and provide reliable statistics.</p></div></div>
-                                                </div>
-                                                <div class="col-md-12 col-sm-12 col-xsm-12 views-row">
-                                                    <div class="views-field views-field-title"><h2 class="field-content">Mission</h2></div>
-                                                    <div class="views-field views-field-body"><div class="field-content"><p>Our mission is to provide socio-economic policies based on high quality and timely statistics; mobilize and prudently manage public financial and material resources in order to achieve sustainable economic growth and development.</p></div></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
                                 <x-sidebar-news-polls />
                             </div>
                         </section>

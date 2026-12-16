@@ -1269,25 +1269,27 @@
 
 /* Year filter */
 .res-year-filter {
-    margin-top: 30px;
-    padding-top: 22px;
-    border-top: 1px solid #d9dee8;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 14px;
+    margin-top: 14px;
 }
 
 .main-content .res-year-filter-title {
-    margin: 0 0 14px;
+    margin: 0;
     font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
-    font-size: 15px;
+    font-size: 13px;
     font-weight: 700;
-    line-height: 18px;
-    color: #10256b;
-    text-transform: uppercase;
-    letter-spacing: 0.03em;
+    line-height: 1.4;
+    color: #555;
+    white-space: nowrap;
 }
 
 .res-year-chips {
     display: flex;
     flex-wrap: wrap;
+    align-items: center;
     gap: 8px;
 }
 
@@ -1943,4 +1945,45 @@
     .service-charter-table tbody td {
         padding: 9px 10px;
     }
+}
+
+.about-overview-mission-vision {
+    margin: 0 0 24px;
+}
+
+.about-overview-mission-vision .view-content {
+    display: block;
+}
+
+.about-overview-mission-vision .views-row {
+    margin-bottom: 22px;
+    padding: 0;
+    float: none;
+    width: auto;
+}
+
+.about-overview-mission-vision .views-row:last-child {
+    margin-bottom: 0;
+}
+
+.main-content .about-overview-mission-vision .views-field-title h2 {
+    margin: 0 0 8px;
+    font-size: 22px;
+    line-height: 1.3;
+}
+
+.about-overview-mission-vision .views-field-body p,
+.about-overview-body p,
+.about-overview-body li {
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+.about-overview-mission-vision .views-field-body p:last-child,
+.about-overview-body p:last-child {
+    margin-bottom: 0;
+}
+
+.about-overview-body ul {
+    margin-bottom: 0;
 }
