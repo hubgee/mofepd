@@ -1991,3 +1991,19 @@
 .about-overview-body ul {
     margin-bottom: 0;
 }
+
+.home-minister-feature {
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.home-minister-feature .views-field-field-mt-banner-image-1 img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.home-minister-feature .views-field-nothing {
+    margin-top: 10px;
+}

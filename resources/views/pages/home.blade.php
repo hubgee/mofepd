@@ -85,9 +85,30 @@
         <div id="main-content" class="clearfix main-content white-region">
             <div class="container">
                 <div class="row">
-                    <section class="col-md-6 col-md-push-3">
+                    <section class="col-md-9">
                         <div id="main" class="clearfix main main-area fade in">
                             <div class="region region-content">
+                                <div class="views-element-container block block-views" id="block-views-block-minister-block-1">
+                                    <div class="content">
+                                        <div class="view view-minister view-id-minister view-display-id-block_1">
+                                            <div class="view-content">
+                                                <div class="col-xs-10 col-xs-offset-1 col-sm-6 col-sm-offset-3 col-md-4 col-md-offset-4 views-row home-minister-feature">
+                                                    <div class="views-field views-field-field-mt-banner-image-1">
+                                                        <div class="field-content">
+                                                            <a href="{{ route('about.leadership') }}" hreflang="en">
+                                                                <img src="{{ asset('images/content/large-portrait/2025-10/minister-joseph-mwanamvekha.jpeg') }}" width="450" height="400" alt="Hon. Joseph Mwanamvekha" title="Minister of Finance, Economic Planning and Decentralization" class="image-style-large-portrait">
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                    <div class="views-field views-field-nothing">
+                                                        <span class="field-content"><a href="{{ route('about.leadership') }}" hreflang="en">Hon. Joseph Mwanamvekha</a><br>Minister of Finance Economic Planning and Decentralization</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
                                 <div id="site-content" class="block block-system block-system-main-block">
                                     <div class="content">
                                         <article about="/home" class="node node--type-page node--view-mode-full clearfix">
@@ -113,33 +134,6 @@
                             </div>
                         </div>
                     </section>
-
-                    <aside class="col-md-3 col-md-pull-6">
-                        <section id="sidebar-first" class="sidebar sidebar-first clearfix fade in">
-                            <div class="region region-sidebar-first">
-                                <div class="views-element-container block block-views" id="block-views-block-minister-block-1">
-                                    <div class="content">
-                                        <div class="view view-minister view-id-minister view-display-id-block_1">
-                                            <div class="view-content">
-                                                <div class="col-md-12 col-sm-12 col-xsm-12 views-row">
-                                                    <div class="views-field views-field-field-mt-banner-image-1">
-                                                        <div class="field-content">
-                                                            <a href="{{ route('about.leadership') }}" hreflang="en">
-                                                                <img src="{{ asset('images/content/large-portrait/2025-10/minister-joseph-mwanamvekha.jpeg') }}" width="450" height="400" alt="Hon. Joseph Mwanamvekha" title="Minister of Finance, Economic Planning and Decentralization" class="image-style-large-portrait">
-                                                            </a>
-                                                        </div>
-                                                    </div>
-                                                    <div class="views-field views-field-nothing">
-                                                        <span class="field-content"><a href="{{ route('about.leadership') }}" hreflang="en">Hon. Joseph Mwanamvekha</a><br>Minister of Finance Economic Planning and Decentralization</span>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </section>
-                    </aside>
 
                     <aside class="col-md-3">
                         <section id="sidebar-second" class="sidebar sidebar-second clearfix fade in">
@@ -242,7 +236,6 @@
                                                             </div>
                                                         @endforeach
                                                     </div>
-                                                    <div class="more-link"><a href="{{ route('systems') }}">More Related Systems</a></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -254,14 +247,7 @@
                             <div id="highlighted-bottom-second" class="highlighted-bottom-second">
                                 <div class="highlighted-bottom-area clearfix">
                                     <div class="region region-highlighted-bottom-second">
-                                        <div id="block-faqintro" class="block block-block-content">
-                                            <h2 class="title">Frequently Asked Questions</h2>
-                                            <div class="content">
-                                                <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item">
-                                                    <p>Want to know more?<br>Visit the <a href="{{ route('faqs') }}">FAQ section</a></p>
-                                                </div>
-                                            </div>
-                                        </div>
+                                        {{-- Reserved for future homepage content. --}}
                                     </div>
                                 </div>
                             </div>
