@@ -1267,6 +1267,92 @@
     font-weight: 700;
 }
 
+/* Year filter */
+.res-year-filter {
+    margin-top: 30px;
+    padding-top: 22px;
+    border-top: 1px solid #d9dee8;
+}
+
+.main-content .res-year-filter-title {
+    margin: 0 0 14px;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 18px;
+    color: #10256b;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.res-year-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.res-year-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 36px;
+    padding: 7px 12px;
+    border: 1px solid #d2dae8;
+    border-radius: 4px;
+    background: #ffffff;
+    color: #10256b;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+}
+
+.res-year-chip:hover,
+.res-year-chip:focus {
+    background: #eef3fb;
+    border-color: #10256b;
+    color: #10256b;
+    text-decoration: none;
+    outline: none;
+}
+
+.res-year-chip:focus-visible {
+    outline: 2px solid #10256b;
+    outline-offset: 2px;
+}
+
+.res-year-chip.active {
+    background: #10256b;
+    border-color: #10256b;
+    color: #ffffff;
+}
+
+.res-year-chip-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 20px;
+    padding: 1px 6px;
+    border-radius: 10px;
+    background: rgba(16, 37, 107, 0.08);
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.res-year-chip.active .res-year-chip-count {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+}
+
+.res-results-summary {
+    margin: 12px 0 0;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #5c6b82;
+}
+
 /* Search */
 .res-search-form {
     position: relative;
@@ -1723,5 +1809,138 @@
         text-align: left;
         font-size: 15px;
         line-height: 1.75;
+    }
+}
+
+/* Service charter document ------------------------------------------------ */
+.service-charter-document {
+    max-width: 1040px;
+    margin: 0 auto;
+    color: #333;
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+.service-charter-table-wrapper {
+    margin: 14px 0 26px;
+    overflow-x: auto;
+    background-color: #fff;
+    border: 1px solid #d9dee8;
+    border-radius: 4px;
+    box-shadow: 0 1px 2px rgba(16, 37, 107, 0.06);
+    -webkit-overflow-scrolling: touch;
+}
+
+.service-charter-table-wrapper:focus-visible {
+    outline: 2px solid #10256b;
+    outline-offset: 2px;
+}
+
+.service-charter-table {
+    width: 100%;
+    min-width: 820px;
+    margin: 0;
+    border-collapse: collapse;
+    table-layout: fixed;
+    color: #333;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.service-charter-table .charter-col-service { width: 37%; }
+.service-charter-table .charter-col-requirements { width: 22%; }
+.service-charter-table .charter-col-fee { width: 11%; }
+.service-charter-table .charter-col-timeline { width: 30%; }
+
+.service-charter-table thead th {
+    padding: 11px 12px;
+    background-color: #10256b;
+    border-right: 1px solid #2b3f80;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-align: left;
+    text-transform: uppercase;
+    vertical-align: middle;
+}
+
+.service-charter-table thead th:last-child {
+    border-right: 0;
+}
+
+.service-charter-table tbody th,
+.service-charter-table tbody td {
+    padding: 11px 12px;
+    background-color: #fff;
+    border-bottom: 1px solid #e5e8ef;
+    border-right: 1px solid #e5e8ef;
+    color: #333;
+    font-weight: 400;
+    text-align: left;
+    vertical-align: top;
+}
+
+.service-charter-table tbody tr > *:last-child {
+    border-right: 0;
+}
+
+.service-charter-table tbody th[scope="row"] {
+    color: #1f2937;
+    font-weight: 600;
+}
+
+.service-charter-table .charter-row-even > * {
+    background-color: #f8fafc;
+}
+
+.service-charter-table .charter-row:hover > * {
+    background-color: #eef3fb;
+}
+
+.service-charter-table .service-group > th {
+    padding: 9px 12px;
+    background-color: #e8edf7;
+    border-top: 2px solid #c9d4ea;
+    border-bottom: 2px solid #c9d4ea;
+    color: #10256b;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.service-charter-table tbody p {
+    margin: 0 0 6px;
+}
+
+.service-charter-table tbody ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.service-charter-table tbody li + li {
+    margin-top: 2px;
+}
+
+.service-charter-table sup {
+    font-size: 0.72em;
+    line-height: 0;
+}
+
+@media (max-width: 767px) {
+    .service-charter-document {
+        font-size: 13px;
+    }
+
+    .service-charter-table {
+        min-width: 780px;
+        font-size: 13px;
+    }
+
+    .service-charter-table thead th,
+    .service-charter-table tbody th,
+    .service-charter-table tbody td {
+        padding: 9px 10px;
     }
 }

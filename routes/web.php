@@ -17,6 +17,7 @@ Route::view('/', 'pages.home')->name('home');
 Route::redirect('/about', '/about-us/overview', 301)->name('about');
 Route::view('/about-us/overview', 'pages.about.overview')->name('about.overview');
 Route::view('/about-us/leadership', 'pages.about.leadership')->name('about.leadership');
+Route::view('/about-us/service-charter', 'pages.about.service-charter')->name('about.service-charter');
 Route::view('/departments', 'pages.home')->name('departments');
 Route::view('/news', 'pages.news')->name('news');
 Route::view('/resources', 'pages.resources')->name('resources');

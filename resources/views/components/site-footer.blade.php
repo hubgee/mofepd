@@ -32,7 +32,7 @@
                             <ul class="clearfix menu">
                                 <li class="menu-item"><a href="{{ route('about.overview') }}">Overview</a></li>
                                 <li class="menu-item"><a href="{{ route('about.leadership') }}">Leadership</a></li>
-                                <li class="menu-item"><a href="{{ route('about') }}#service-charter">Service Charter</a></li>
+                                <li class="menu-item"><a href="{{ route('about.service-charter') }}">Service Charter</a></li>
                                 <li class="menu-item"><a href="{{ route('about') }}#partners">Partners</a></li>
                                 <li class="menu-item"><a href="{{ route('faqs') }}">Frequently Asked Questions</a></li>
                             </ul>
@@ -134,7 +134,6 @@
                                 <ul class="clearfix menu">
                                     <li class="menu-item"><a href="{{ route('home') }}" class="is-active">Home</a></li>
                                     <li class="menu-item"><a href="{{ route('faqs') }}">FAQs</a></li>
-                                    <li class="menu-item"><a href="{{ route('resources') }}?archive=1">Archives</a></li>
                                     <li class="menu-item"><a href="{{ route('about.privacy-policy') }}">Privacy Policy</a></li>
                                     <li class="menu-item"><a href="{{ route('about.disclaimer') }}">Disclaimer</a></li>
                                     <li class="menu-item"><a href="{{ route('contact') }}">Contact Us</a></li>

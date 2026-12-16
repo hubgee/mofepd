@@ -57,6 +57,9 @@ class AboutPolicyPagesTest extends TestCase
         $this->assertSame(0, substr_count($content, 'class="sf-depth-2">Privacy Policy</a>'));
         $this->assertSame(0, substr_count($content, 'class="sf-depth-2">Frequently Asked Questions</a>'));
         $this->assertSame(0, substr_count($content, 'class="sf-depth-2">Contact Us</a>'));
+        $this->assertSame(0, substr_count($content, 'class="sf-depth-2">Partners</a>'));
+        $this->assertSame(0, substr_count($content, 'class="sf-depth-2">Archives</a>'));
+        $this->assertSame(0, substr_count($content, '?archive=1'));
         $response->assertSee('<li class="menu-item"><a href="http://localhost:8000/about-us/privacy-policy">Privacy Policy</a></li>', false);
         $response->assertSee('<li class="menu-item"><a href="http://localhost:8000/about-us/disclaimer">Disclaimer</a></li>', false);
     }

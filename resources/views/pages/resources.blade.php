@@ -1,7 +1,8 @@
 @extends('layouts.site')
 
 @php
-    // Hardcoded resources content copied from the Figma design; replaced by the CMS later.
+    // Hardcoded resources content; shaped like rows a Filament-managed "resources"
+    // table will provide later (category, published_at, file type, storage path).
     $categories = [
         'strategic-documents' => 'Strategic Documents',
         'budget-statements' => 'Budget Statements',
@@ -21,46 +22,71 @@
 
     $activeName = $categories[$activeSlug];
 
-    // Placeholder document files; links stay inert until real files are supplied.
-    $documentsByCategory = [
-        'strategic-documents' => [
-            ['title' => 'Malawi 2026 SDG Comprehensive Review Final Review.pdf', 'type' => 'pdf', 'url' => '#'],
-            ['title' => 'Press Statement.jpg', 'type' => 'image', 'url' => '#'],
-            ['title' => 'Malawi 2026 SDG Comprehensive Review Final Review.pdf', 'type' => 'pdf', 'url' => '#'],
-            ['title' => 'Malawi 2026 SDG Comprehensive Review Final Review.pdf', 'type' => 'pdf', 'url' => '#'],
-            ['title' => 'Malawi 2026 SDG Comprehensive Review Final Review.pdf', 'type' => 'pdf', 'url' => '#'],
-            ['title' => 'Malawi 2026 SDG Comprehensive Review Final Review.pdf', 'type' => 'pdf', 'url' => '#'],
-            ['title' => 'Malawi 2026 SDG Comprehensive Review Final Review.pdf', 'type' => 'pdf', 'url' => '#'],
-            ['title' => 'Malawi Growth and Development Strategy III.pdf', 'type' => 'pdf', 'url' => '#'],
-            ['title' => 'Malawi Vision 2063 Implementation Plan.pdf', 'type' => 'pdf', 'url' => '#'],
-            ['title' => 'Public Finance Management Act 2022.pdf', 'type' => 'pdf', 'url' => '#'],
-            ['title' => 'National Budget Framework Paper 2026-2027.pdf', 'type' => 'pdf', 'url' => '#'],
-            ['title' => 'Medium Term Expenditure Framework 2026-2029.pdf', 'type' => 'pdf', 'url' => '#'],
-            ['title' => 'Fiscal Policy Statement 2026.pdf', 'type' => 'pdf', 'url' => '#'],
-            ['title' => 'Debt Sustainability Analysis 2025.pdf', 'type' => 'pdf', 'url' => '#'],
-            ['title' => 'Aid Management Platform Report 2025.pdf', 'type' => 'pdf', 'url' => '#'],
-        ],
+    // Placeholder files; links stay inert until real files are supplied.
+    // Keep this as a flat, table-shaped list so the CMS swap is a query change.
+    $documents = [
+        ['title' => 'Malawi 2026 SDG Comprehensive Review Final Review.pdf', 'category' => 'strategic-documents', 'type' => 'pdf', 'published_at' => '2026-10-15', 'url' => '#'],
+        ['title' => 'National Budget Framework Paper 2026-2027.pdf', 'category' => 'strategic-documents', 'type' => 'pdf', 'published_at' => '2026-05-20', 'url' => '#'],
+        ['title' => 'Medium Term Expenditure Framework 2026-2029.pdf', 'category' => 'strategic-documents', 'type' => 'pdf', 'published_at' => '2026-04-10', 'url' => '#'],
+        ['title' => 'Fiscal Policy Statement 2026.pdf', 'category' => 'strategic-documents', 'type' => 'pdf', 'published_at' => '2026-02-28', 'url' => '#'],
+        ['title' => 'Debt Sustainability Analysis 2025.pdf', 'category' => 'strategic-documents', 'type' => 'pdf', 'published_at' => '2025-11-14', 'url' => '#'],
+        ['title' => 'Aid Management Platform Report 2025.pdf', 'category' => 'strategic-documents', 'type' => 'pdf', 'published_at' => '2025-08-05', 'url' => '#'],
+        ['title' => 'Public Finance Management Strategy 2023-2028.pdf', 'category' => 'strategic-documents', 'type' => 'pdf', 'published_at' => '2024-03-18', 'url' => '#'],
+        ['title' => 'Malawi Growth and Development Strategy III.pdf', 'category' => 'strategic-documents', 'type' => 'pdf', 'published_at' => '2023-06-01', 'url' => '#'],
+        ['title' => 'Malawi Vision 2063 Implementation Plan.pdf', 'category' => 'strategic-documents', 'type' => 'pdf', 'published_at' => '2021-01-19', 'url' => '#'],
+        ['title' => 'Press Statement.jpg', 'category' => 'strategic-documents', 'type' => 'image', 'published_at' => '2024-07-09', 'url' => '#'],
     ];
 
-    $documents = $documentsByCategory[$activeSlug] ?? [];
+    $yearOf = static function (array $document): string {
+        $publishedAt = (string) ($document['published_at'] ?? '');
+
+        return $publishedAt !== '' ? substr($publishedAt, 0, 4) : '';
+    };
+
+    $documents = array_values(array_filter($documents, static function (array $document) use ($activeSlug): bool {
+        return ($document['category'] ?? '') === $activeSlug;
+    }));
+
+    $years = collect($documents)
+        ->map(fn (array $document): string => $yearOf($document))
+        ->filter()
+        ->countBy()
+        ->sortKeysDesc()
+        ->all();
+
+    $activeYear = (string) request('year', '');
+
+    if ($activeYear !== '' && ! array_key_exists($activeYear, $years)) {
+        $activeYear = '';
+    }
+
+    if ($activeYear !== '') {
+        $documents = array_values(array_filter($documents, static function (array $document) use ($activeYear, $yearOf): bool {
+            return $yearOf($document) === $activeYear;
+        }));
+    }
 
     $search = trim((string) request('q', ''));
 
     if ($search !== '') {
-        $documents = array_values(array_filter($documents, function (array $document) use ($search): bool {
+        $documents = array_values(array_filter($documents, static function (array $document) use ($search): bool {
             return stripos($document['title'], $search) !== false;
         }));
     }
 
     $perPage = 7;
-    $lastPage = max(1, (int) ceil(count($documents) / $perPage));
+    $filteredTotal = count($documents);
+    $lastPage = max(1, (int) ceil($filteredTotal / $perPage));
     $currentPage = min(max(1, (int) request('page', 1)), $lastPage);
     $documents = array_slice($documents, ($currentPage - 1) * $perPage, $perPage);
 
-    $pagerQuery = array_filter([
+    $baseQuery = array_filter([
         'category' => $activeSlug,
+        'year' => $activeYear !== '' ? $activeYear : null,
         'q' => $search !== '' ? $search : null,
-    ], fn ($value) => $value !== null && $value !== '');
+    ], static fn ($value) => $value !== null && $value !== '');
+
+    $pagerQuery = $baseQuery;
 
     // Placeholder stories mirrored from the design; they link to the News page for now.
     $newsItems = [
@@ -155,6 +181,31 @@
                                     </li>
                                 @endforeach
                             </ul>
+
+                            @if (count($years) > 0)
+                                <div class="res-year-filter">
+                                    <h3 class="res-year-filter-title">Filter by year</h3>
+                                    <div class="res-year-chips" aria-label="Filter by year">
+                                        <a
+                                            href="{{ route('resources', array_filter(['category' => $activeSlug, 'q' => $search !== '' ? $search : null])) }}"
+                                            class="res-year-chip {{ $activeYear === '' ? 'active' : '' }}"
+                                            @if ($activeYear === '') aria-current="true" @endif
+                                        >
+                                            <span>All</span>
+                                        </a>
+                                        @foreach ($years as $year => $count)
+                                            <a
+                                                href="{{ route('resources', array_filter(['category' => $activeSlug, 'year' => $year, 'q' => $search !== '' ? $search : null])) }}"
+                                                class="res-year-chip {{ $activeYear === (string) $year ? 'active' : '' }}"
+                                                @if ($activeYear === (string) $year) aria-current="true" @endif
+                                            >
+                                                <span>{{ $year }}</span>
+                                                <span class="res-year-chip-count">{{ $count }}</span>
+                                            </a>
+                                        @endforeach
+                                    </div>
+                                </div>
+                            @endif
                         </div>
                     </aside>
 
@@ -165,6 +216,9 @@
                         <form action="{{ route('resources') }}" method="GET" class="res-search-form">
                             @if ($activeSlug !== 'strategic-documents')
                                 <input type="hidden" name="category" value="{{ $activeSlug }}">
+                            @endif
+                            @if ($activeYear !== '')
+                                <input type="hidden" name="year" value="{{ $activeYear }}">
                             @endif
                             <input
                                 type="text"
@@ -178,6 +232,18 @@
                                 <i class="fa fa-search" aria-hidden="true"></i>
                             </button>
                         </form>
+
+                        @if (count($years) > 0)
+                            <p class="res-results-summary">
+                                Showing {{ count($documents) }} of {{ $filteredTotal }} document{{ $filteredTotal === 1 ? '' : 's' }}
+                                @if ($activeYear !== '')
+                                    in {{ $activeYear }}
+                                @endif
+                                @if ($search !== '')
+                                    matching "{{ $search }}"
+                                @endif
+                            </p>
+                        @endif
 
                         <ul class="res-doc-list">
                             @forelse ($documents as $document)
