@@ -89,7 +89,7 @@
                                                     </div>
 
                                                     <div class="node__links">
-                                                        <ul class="links inline"><li class="statistics-counter">1681 views</li></ul>
+                                                        <ul class="links inline"><li class="statistics-counter">1682 views</li></ul>
                                                     </div>
                                                 </div>
                                             </div>
@@ -102,7 +102,7 @@
                                         <div class="row view-promoted-items view view-partners view-id-partners view-display-id-block_2">
                                             <div class="view-content">
                                                 @foreach ($partnersList as $partner)
-                                                    <div class="col-md-4 col-sm-6 col-xsm-12 views-row">
+                                                    <div class="col-md-4 col-sm-6 col-xs-12 views-row">
                                                         <div class="views-field views-field-field-image">
                                                             <div class="field-content">
                                                                 <a href="{{ $partner['url'] }}" target="_blank" rel="noopener">
