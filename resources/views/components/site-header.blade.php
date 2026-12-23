@@ -107,7 +107,14 @@
                                                                 <li class="sf-depth-2 sf-no-children"><a href="{{ route('about.overview') }}" class="sf-depth-2">Overview</a></li>
                                                                 <li class="sf-depth-2 sf-no-children"><a href="{{ route('about.leadership') }}" class="sf-depth-2">Leadership</a></li>
                                                                 <li class="sf-depth-2 sf-no-children"><a href="{{ route('about.service-charter') }}" class="sf-depth-2">Service Charter</a></li>
+                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('about.partners') }}" class="sf-depth-2">Partners</a></li>
                                                                 <li class="sf-depth-2 sf-no-children"><a href="{{ route('about.related-systems') }}" class="sf-depth-2">Related Systems</a></li>
+                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('polls') }}" class="sf-depth-2">Opinion Polls</a></li>
+                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('about.frequently-asked-questions') }}" class="sf-depth-2">Frequently Asked Questions</a></li>
+                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('about.archives') }}" class="sf-depth-2">Archives</a></li>
+                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('about.disclaimer') }}" class="sf-depth-2">Disclaimer</a></li>
+                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('about.privacy-policy') }}" class="sf-depth-2">Privacy Policy</a></li>
+                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('contact-us') }}" class="sf-depth-2">Contact Us</a></li>
                                                             </ul>
                                                         </li>
                                                         <li class="sf-depth-1 menuparent">

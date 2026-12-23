@@ -33,8 +33,8 @@
                                 <li class="menu-item"><a href="{{ route('about.overview') }}">Overview</a></li>
                                 <li class="menu-item"><a href="{{ route('about.leadership') }}">Leadership</a></li>
                                 <li class="menu-item"><a href="{{ route('about.service-charter') }}">Service Charter</a></li>
-                                <li class="menu-item"><a href="{{ route('about') }}#partners">Partners</a></li>
-                                <li class="menu-item"><a href="{{ route('faqs') }}">Frequently Asked Questions</a></li>
+                                <li class="menu-item"><a href="{{ route('about.partners') }}">Partners</a></li>
+                                <li class="menu-item"><a href="{{ route('about.frequently-asked-questions') }}">Frequently Asked Questions</a></li>
                             </ul>
                         </nav>
                     </div>
@@ -104,7 +104,7 @@
                                         </div>
                                     </div>
                                 </div>
-                                <div class="more-link"><a href="{{ route('faqs') }}">More Polls</a></div>
+                                <div class="more-link"><a href="{{ route('polls') }}">More Polls</a></div>
                             </div>
                         </div>
 
