@@ -783,6 +783,49 @@
     }
 }
 
+/* Partners page grid (scoped to partners block only) */
+#block-views-block-partners-block-2 .view-partners .view-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px 20px;
+}
+
+#block-views-block-partners-block-2 .view-partners .views-row {
+    float: none;
+    margin: 0;
+    padding: 12px 10px 14px;
+    width: calc(33.333% - 20px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-bottom: 5px solid #e1e1e1;
+}
+
+#block-views-block-partners-block-2 .view-partners .views-row .views-field-field-image .field-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 110px;
+}
+
+#block-views-block-partners-block-2 .view-partners .views-row .views-field-title {
+    margin-top: 8px;
+}
+
+@media (max-width: 991px) {
+    #block-views-block-partners-block-2 .view-partners .views-row {
+        width: calc(50% - 20px);
+    }
+}
+
+@media (max-width: 600px) {
+    #block-views-block-partners-block-2 .view-partners .views-row {
+        width: 100%;
+    }
+}
+
 /* Treasury divisions accordion */
 .treasury-divisions {
     margin-top: 0.5em;

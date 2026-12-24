@@ -6,8 +6,8 @@
     @php
         $partnersList = [
             ['name' => 'World Bank', 'alt' => 'World Bank Logo', 'url' => 'https://www.worldbank.org/en/country/malawi', 'image' => 'images/content/2024-03/world-bank.png', 'width' => 750, 'height' => 500],
-            ['name' => 'European Union', 'alt' => 'European Union Logo', 'url' => 'https://www.eeas.europa.eu/delegations/malawi_en', 'image' => 'images/content/2024-03/eu-logo.png', 'width' => 153, 'height' => 100],
             ['name' => 'International Monetary Fund', 'alt' => 'IMF Logo', 'url' => 'https://www.imf.org/en/Countries/MWI', 'image' => 'images/content/2025-02/IMF_Logo.png', 'width' => 300, 'height' => 306],
+            ['name' => 'European Union', 'alt' => 'European Union Logo', 'url' => 'https://www.eeas.europa.eu/delegations/malawi_en', 'image' => 'images/content/2024-03/eu-logo.png', 'width' => 153, 'height' => 100],
             ['name' => 'African Development Bank (ADB)', 'alt' => 'African Development Bank Logo', 'url' => 'https://www.afdb.org/en/countries/southern-africa/malawi', 'image' => 'images/content/2024-03/ADB.png', 'width' => 750, 'height' => 500],
             ['name' => 'Japan International Cooperation Agency (JICA)', 'alt' => 'JICA Logo', 'url' => 'https://www.jica.go.jp/english/overseas/malawi/office/index.html', 'image' => 'images/content/2024-03/JICA.png', 'width' => 565, 'height' => 461],
             ['name' => "Norwegian People's Aid", 'alt' => "Norwegian People's Aid Logo", 'url' => 'https://www.npaid.org', 'image' => 'images/content/2024-03/NPA.jpg', 'width' => 318, 'height' => 313],
