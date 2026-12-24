@@ -35,7 +35,8 @@ class AboutPolicyPagesTest extends TestCase
         $content = $response->getContent();
 
         $response->assertOk();
-        $response->assertSee('<h1 class="title page-title text-center">Privacy Policy</h1>', false);
+        $response->assertSee('<h1 class="title page-title">Privacy Policy</h1>', false);
+        $response->assertDontSee('<h1 class="title page-title text-center">Privacy Policy</h1>', false);
         $response->assertSee('672 views', false);
         $response->assertSee('Browsing Our Website', false);
         $response->assertSee('Accessing Services through the Website', false);
@@ -43,8 +44,12 @@ class AboutPolicyPagesTest extends TestCase
         $response->assertSee('Changes to the Privacy Policy', false);
         $response->assertSee('Queries Regarding the Privacy Policy', false);
         $response->assertSee('policy-document', false);
-        $response->assertDontSee('<aside class="col-md-4">', false);
-        $response->assertDontSee('view-sidebar-latest-news-and-events', false);
+        $response->assertSee('<aside class="col-md-4 fix-sidebar-second">', false);
+        $response->assertSee('id="sidebar-second"', false);
+        $response->assertSee('view-sidebar-latest-news-and-events', false);
+        $response->assertSee('<h2 class="title">News</h2>', false);
+        $response->assertSee('<a href="http://localhost:8000/news">More News</a>', false);
+        $response->assertDontSee('finance.gov.mw', false);
         $response->assertSee('<h2 class="title">Partners</h2>', false);
         $this->assertSame(1, substr_count($content, 'class="partners-strip"'));
     }

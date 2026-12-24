@@ -36,12 +36,12 @@
         <div id="main-content" class="clearfix main-content white-region">
             <div class="container">
                 <div class="row">
-                    <section class="col-md-10 col-md-offset-1">
+                    <section class="col-md-8">
                         <div id="main" class="clearfix main main-area fade in">
                             <div class="region region-content">
                                 <div id="block-startupgrowth-page-title" class="block block-core block-page-title-block">
                                     <div class="content">
-                                        <h1 class="title page-title text-center">Privacy Policy</h1>
+                                        <h1 class="title page-title">Privacy Policy</h1>
                                     </div>
                                 </div>
 
@@ -84,6 +84,14 @@
                             </div>
                         </div>
                     </section>
+
+                    <aside class="col-md-4 fix-sidebar-second">
+                        <section id="sidebar-second" class="sidebar sidebar-second clearfix fade in">
+                            <div class="region region-sidebar-second">
+                                <x-sidebar-news-polls />
+                            </div>
+                        </section>
+                    </aside>
                 </div>
             </div>
         </div>
