@@ -5,9 +5,9 @@
  */
 
 /* Full-width banner ------------------------------------------------------ */
-.banner,
-.banner-inside,
-.banner-area,
+#banner:has(#slideshow-fullwidth),
+#banner:has(#slideshow-fullwidth) .banner-inside,
+#banner:has(#slideshow-fullwidth) .banner-area,
 #slideshow-fullwidth,
 #slideshow-fullwidth .rev_slider,
 #slideshow-fullwidth .rev_slider ul,
@@ -79,6 +79,7 @@
 #slideshow-internal .rev_slider li {
     position: absolute;
     inset: 0;
+    visibility: visible;
 }
 
 #slideshow-internal .rev_slider li > img {
@@ -744,9 +745,9 @@
 }
 
 @media (max-width: 991px) {
-    .banner,
-    .banner-inside,
-    .banner-area,
+    #banner:has(#slideshow-fullwidth),
+    #banner:has(#slideshow-fullwidth) .banner-inside,
+    #banner:has(#slideshow-fullwidth) .banner-area,
     #slideshow-fullwidth,
     #slideshow-fullwidth .rev_slider,
     #slideshow-fullwidth .rev_slider ul,
@@ -762,9 +763,9 @@
 }
 
 @media (max-width: 767px) {
-    .banner,
-    .banner-inside,
-    .banner-area,
+    #banner:has(#slideshow-fullwidth),
+    #banner:has(#slideshow-fullwidth) .banner-inside,
+    #banner:has(#slideshow-fullwidth) .banner-area,
     #slideshow-fullwidth,
     #slideshow-fullwidth .rev_slider,
     #slideshow-fullwidth .rev_slider ul,
