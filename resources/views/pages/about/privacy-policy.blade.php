@@ -70,7 +70,7 @@
                                                             We may change our Privacy Policy from time to time, but we endeavor to treat information we possess solely for the purpose for which it was collected. At times, we may be obliged to share the information with other Malawi government and foreign government agencies in accordance with prevailing laws</p>
 
                                                         <p><strong>Queries Regarding the Privacy Policy</strong><br>
-                                                            If you have any queries about this privacy policy or require further information, feel free to <a href="{{ route('contact') }}">contact us</a></p>
+                                                            If you have any queries about this privacy policy or require further information, feel free to <a href="{{ route('contact-us') }}">contact us</a></p>
                                                     </div>
 
                                                     <div class="node__links">

@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\ContactController;
 use App\Http\Controllers\DepartmentController;
 use Illuminate\Support\Facades\Route;
 
@@ -31,7 +32,8 @@ Route::view('/about-us/disclaimer', 'pages.about.disclaimer')->name('about.discl
 Route::view('/about-us/privacy-policy', 'pages.about.privacy-policy')->name('about.privacy-policy');
 Route::redirect('/faqs', '/about-us/frequently-asked-questions', 301)->name('faqs');
 Route::redirect('/contact', '/contact-us', 301)->name('contact');
-Route::view('/contact-us', 'pages.home')->name('contact-us');
+Route::get('/contact-us', [ContactController::class, 'show'])->name('contact-us');
+Route::post('/contact-us', [ContactController::class, 'send'])->name('contact-us.send');
 
 Route::get('/departments/treasury', [DepartmentController::class, 'treasury'])->name('departments.treasury');
 Route::get('/departments/economic-planning-and-decentralization', [DepartmentController::class, 'economicPlanningAndDecentralization'])->name('departments.economic-planning-and-decentralization');

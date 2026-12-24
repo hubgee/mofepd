@@ -156,7 +156,7 @@
                                                                 <li class="sf-depth-2 sf-no-children"><a href="{{ route('resources') }}" class="sf-depth-2">Photo and Video Gallery</a></li>
                                                             </ul>
                                                         </li>
-                                                        <li class="sf-depth-1 sf-no-children"><a href="{{ route('contact') }}" class="sf-depth-1">Contact Us</a></li>
+                                                        <li class="sf-depth-1 sf-no-children"><a href="{{ route('contact-us') }}" class="sf-depth-1">Contact Us</a></li>
                                                     </ul>
                                                 </div>
                                             </div>
