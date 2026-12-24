@@ -11,11 +11,11 @@
         ];
 
         $latestResources = [
-            ['title' => 'Malawi 2026 SDG Comprehensive Review Final.pdf', 'size' => '3.89 MB', 'url' => 'https://finance.gov.mw/documents/uploads/2026-10/Malawi%202026%20SDG%20Comprehensive%20Review%20Final.pdf'],
-            ['title' => 'Press Statement.jpg', 'size' => '177.88 KB', 'url' => 'https://finance.gov.mw/documents/uploads/2026-09/Press%20Statement.jpg'],
-            ['title' => 'PFM (Cash mgt_PPP_IFMIS, TSA) Regulations 2023', 'size' => '276.81 KB', 'url' => 'https://finance.gov.mw/documents/uploads/2026-08/PFM%20%28Cash%20mgt_PPP_IFMIS%2C%20TSA%29%20Regulations%202023.pdf'],
-            ['title' => 'National Budget Regulations.', 'size' => '2.06 MB', 'url' => 'https://finance.gov.mw/documents/uploads/2026-08/National%20Budget%20Regulations.pdf'],
-            ['title' => 'PFM(TR_1)', 'size' => '84.17 KB', 'url' => 'https://finance.gov.mw/documents/uploads/2026-08/PFM%28TR_1%29.PDF'],
+            ['title' => 'Malawi 2026 SDG Comprehensive Review Final.pdf', 'size' => '3.89 MB'],
+            ['title' => 'Press Statement.jpg', 'size' => '177.88 KB'],
+            ['title' => 'PFM (Cash mgt_PPP_IFMIS, TSA) Regulations 2023', 'size' => '276.81 KB'],
+            ['title' => 'National Budget Regulations.', 'size' => '2.06 MB'],
+            ['title' => 'PFM(TR_1)', 'size' => '84.17 KB'],
         ];
 
         $departments = [
@@ -151,7 +151,7 @@
                                                                     <thead><tr><th>Attachment</th><th>Size</th></tr></thead>
                                                                     <tbody>
                                                                         <tr class="odd">
-                                                                            <td><span class="file file--mime-application-pdf file--application-pdf"><a href="{{ $resource['url'] }}" target="_blank" rel="noopener">{{ $resource['title'] }}</a></span></td>
+                                                                            <td><span class="file file--mime-application-pdf file--application-pdf">{{ $resource['title'] }}</span></td>
                                                                             <td>{{ $resource['size'] }}</td>
                                                                         </tr>
                                                                     </tbody>

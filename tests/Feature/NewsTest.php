@@ -40,4 +40,14 @@ class NewsTest extends TestCase
         $response->assertSee('Finance minister upbeat on MRA tax collection', false);
         $response->assertDontSee('GOVERNMENT OF MALAWI GETS K4.4 BILLION FOR LILONGWE ROAD REHABILITATION EQUIPMENT FROM GOVERNMENT AND PEOPLE OF JAPAN', false);
     }
+
+    public function test_the_news_pages_do_not_link_to_the_live_site(): void
+    {
+        foreach ([1, 2, 3] as $page) {
+            $response = $this->get('/news?page='.$page);
+
+            $response->assertOk();
+            $response->assertDontSee('finance.gov.mw', false);
+        }
+    }
 }
