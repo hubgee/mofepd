@@ -6,19 +6,24 @@ use Tests\TestCase;
 
 class AboutServiceCharterTest extends TestCase
 {
-    public function test_the_service_charter_page_renders_as_a_centered_document(): void
+    public function test_the_service_charter_page_renders_with_a_news_sidebar(): void
     {
         $response = $this->get('/about-us/service-charter');
         $content = $response->getContent();
 
         $response->assertOk();
-        $response->assertSee('<h1 class="title page-title text-center">Service Charter</h1>', false);
+        $response->assertSee('<h1 class="title page-title">Service Charter</h1>', false);
+        $response->assertDontSee('<h1 class="title page-title text-center">Service Charter</h1>', false);
         $response->assertSee('class="clearfix banner breadcrumb-banner"', false);
         $response->assertDontSee('department-hero', false);
         $response->assertSee('1054 views', false);
         $response->assertSee('service-charter-document', false);
-        $response->assertDontSee('<aside class="col-md-4">', false);
-        $response->assertDontSee('view-sidebar-latest-news-and-events', false);
+        $response->assertSee('<aside class="col-md-4 fix-sidebar-second">', false);
+        $response->assertSee('id="sidebar-second"', false);
+        $response->assertSee('view-sidebar-latest-news-and-events', false);
+        $response->assertSee('<h2 class="title">News</h2>', false);
+        $response->assertSee('<a href="http://localhost:8000/news">More News</a>', false);
+        $response->assertDontSee('finance.gov.mw', false);
         $response->assertSee('<h2 class="title">Partners</h2>', false);
         $this->assertSame(1, substr_count($content, 'class="partners-strip"'));
     }

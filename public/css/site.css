@@ -1902,22 +1902,14 @@
 
 .service-charter-table-wrapper {
     margin: 14px 0 26px;
-    overflow-x: auto;
     background-color: #fff;
     border: 1px solid #d9dee8;
     border-radius: 4px;
     box-shadow: 0 1px 2px rgba(16, 37, 107, 0.06);
-    -webkit-overflow-scrolling: touch;
-}
-
-.service-charter-table-wrapper:focus-visible {
-    outline: 2px solid #10256b;
-    outline-offset: 2px;
 }
 
 .service-charter-table {
     width: 100%;
-    min-width: 820px;
     margin: 0;
     border-collapse: collapse;
     table-layout: fixed;
@@ -1926,10 +1918,10 @@
     line-height: 1.5;
 }
 
-.service-charter-table .charter-col-service { width: 37%; }
-.service-charter-table .charter-col-requirements { width: 22%; }
+.service-charter-table .charter-col-service { width: 34%; }
+.service-charter-table .charter-col-requirements { width: 19%; }
 .service-charter-table .charter-col-fee { width: 11%; }
-.service-charter-table .charter-col-timeline { width: 30%; }
+.service-charter-table .charter-col-timeline { width: 36%; }
 
 .service-charter-table thead th {
     padding: 11px 12px;
@@ -1956,6 +1948,7 @@
     border-right: 1px solid #e5e8ef;
     color: #333;
     font-weight: 400;
+    overflow-wrap: break-word;
     text-align: left;
     vertical-align: top;
 }
@@ -2009,18 +2002,17 @@
 
 @media (max-width: 767px) {
     .service-charter-document {
-        font-size: 13px;
+        font-size: 12px;
     }
 
     .service-charter-table {
-        min-width: 780px;
-        font-size: 13px;
+        font-size: 12px;
     }
 
     .service-charter-table thead th,
     .service-charter-table tbody th,
     .service-charter-table tbody td {
-        padding: 9px 10px;
+        padding: 8px 6px;
     }
 }
 

@@ -320,12 +320,12 @@
         <div id="main-content" class="clearfix main-content white-region">
             <div class="container">
                 <div class="row">
-                    <section class="col-md-10 col-md-offset-1">
+                    <section class="col-md-8">
                         <div id="main" class="clearfix main main-area fade in">
                             <div class="region region-content">
                                 <div id="block-startupgrowth-page-title" class="block block-core block-page-title-block">
                                     <div class="content">
-                                        <h1 class="title page-title text-center">Service Charter</h1>
+                                        <h1 class="title page-title">Service Charter</h1>
                                     </div>
                                 </div>
 
@@ -339,7 +339,7 @@
                                                     </header>
 
                                                     <div property="schema:text" class="clearfix text-formatted field field--name-body field--type-text-with-summary field__item service-charter-document">
-                                                        <div class="service-charter-table-wrapper" role="region" aria-label="Service charter table" tabindex="0">
+                                                        <div class="service-charter-table-wrapper" role="region" aria-label="Service charter table">
                                                             <table class="service-charter-table">
                                                                 <caption class="sr-only">Service commitments, client requirements, fees and timelines</caption>
                                                                 <colgroup>
@@ -390,6 +390,14 @@
                             </div>
                         </div>
                     </section>
+
+                    <aside class="col-md-4 fix-sidebar-second">
+                        <section id="sidebar-second" class="sidebar sidebar-second clearfix fade in">
+                            <div class="region region-sidebar-second">
+                                <x-sidebar-news-polls />
+                            </div>
+                        </section>
+                    </aside>
                 </div>
             </div>
         </div>
