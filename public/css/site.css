@@ -351,6 +351,12 @@
     content: none;
 }
 
+#page.resources-gallery-page .view-photo-and-video-gallery .views-field-field-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
 /* Departments ------------------------------------------------------------- */
 .region-highlighted .view-departments .views-row img {
     width: 100%;

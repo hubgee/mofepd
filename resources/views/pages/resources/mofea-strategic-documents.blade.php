@@ -102,78 +102,12 @@
                                 <div class="views-element-container block block-views block-views-blockstrategic-documents-block-1" id="block-views-block-strategic-documents-block-1">
                                     <div class="content">
                                         <div class="view view-strategic-documents view-id-strategic_documents view-display-id-block_1">
-                                            <div class="view-content">
-                                                @foreach ($visibleDocuments as $document)
-                                                    <div class="downloadable-documents views-row">
-                                                        <div class="views-field views-field-created"><span class="field-content">{{ $document['date'] }}</span></div>
-                                                        <div class="views-field views-field-field-mt-document">
-                                                            <div class="field-content">
-                                                                <table data-striping="1">
-                                                                    <thead>
-                                                                        <tr>
-                                                                            <th>Attachment</th>
-                                                                            <th>Size</th>
-                                                                        </tr>
-                                                                    </thead>
-                                                                    <tbody>
-                                                                        <tr class="odd">
-                                                                            <td>
-                                                                                <span class="file {{ $document['type'] === 'image' ? 'file--mime-image-jpeg file--image' : 'file--mime-application-pdf file--application-pdf' }}">
-                                                                                    <a href="#" title="{{ $document['title'] }}">{{ $document['title'] }}</a>
-                                                                                </span>
-                                                                            </td>
-                                                                            <td>{{ $document['size'] }}</td>
-                                                                        </tr>
-                                                                    </tbody>
-                                                                </table>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                @endforeach
-                                            </div>
-
-                                            <nav class="pager" role="navigation" aria-labelledby="pagination-heading">
-                                                <h4 id="pagination-heading" class="visually-hidden">Pagination</h4>
-                                                <ul class="pager__items js-pager__items">
-                                                    @if ($page > 0)
-                                                        <li class="pager__item pager__item--first">
-                                                            <a href="{{ route('resources.strategic-documents.mofea-strategic-documents', ['page' => 0]) }}" title="Go to first page">
-                                                                <span class="visually-hidden">First page</span>
-                                                                <span aria-hidden="true">&laquo; First</span>
-                                                            </a>
-                                                        </li>
-                                                        <li class="pager__item pager__item--previous">
-                                                            <a href="{{ route('resources.strategic-documents.mofea-strategic-documents', ['page' => $page - 1]) }}" title="Go to previous page" rel="prev">
-                                                                <span class="visually-hidden">Previous page</span>
-                                                                <span aria-hidden="true">&lt; Previous</span>
-                                                            </a>
-                                                        </li>
-                                                    @endif
-
-                                                    @for ($p = 0; $p <= $lastPage; $p++)
-                                                        <li class="pager__item {{ $p === $page ? 'is-active' : '' }}">
-                                                            <a href="{{ route('resources.strategic-documents.mofea-strategic-documents', ['page' => $p]) }}" title="{{ $p === $page ? 'Current page' : 'Go to page ' . ($p + 1) }}">
-                                                                <span class="visually-hidden">{{ $p === $page ? 'Current page' : 'Page' }}</span>{{ $p + 1 }}
-                                                            </a>
-                                                        </li>
-                                                    @endfor
-
-                                                    @if ($page < $lastPage)
-                                                        <li class="pager__item pager__item--next">
-                                                            <a href="{{ route('resources.strategic-documents.mofea-strategic-documents', ['page' => $page + 1]) }}" title="Go to next page" rel="next">
-                                                                <span class="visually-hidden">Next page</span>
-                                                                <span aria-hidden="true">Next &gt;</span>
-                                                            </a>
-                                                        </li>
-                                                        <li class="pager__item pager__item--last">
-                                                            <a href="{{ route('resources.strategic-documents.mofea-strategic-documents', ['page' => $lastPage]) }}" title="Go to last page">
-                                                                <span class="visually-hidden">Last page</span>
-                                                                <span aria-hidden="true">Last &#187;</span>
-                                                            </a>
-                                                        </li>
-                                                    @endif
-                                                </ul>
-                                            </nav>
+                                            <x-resource-document-list
+                                                :documents="$visibleDocuments"
+                                                routeName="resources.strategic-documents.mofea-strategic-documents"
+                                                :page="$page"
+                                                :lastPage="$lastPage"
+                                            />
                                         </div>
                                     </div>
                                 </div>
