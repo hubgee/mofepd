@@ -133,27 +133,27 @@
                                                                 <li class="sf-depth-2 menuparent">
                                                                     <span class="sf-depth-2 menuparent nolink">Strategic Documents</span>
                                                                     <ul>
-                                                                        <li class="sf-depth-3 menuparent"><a href="{{ route('resources', ['category' => 'strategic-documents']) }}" class="sf-depth-3 menuparent">MoFEA Strategic Documents</a></li>
-                                                                        <li class="sf-depth-3 sf-no-children"><a href="{{ route('resources') }}" class="sf-depth-3">PFM Rolling Plans</a></li>
+                                                                        <li class="sf-depth-3 menuparent"><a href="{{ route('resources.strategic-documents.mofea-strategic-documents') }}" class="sf-depth-3 menuparent">MoFEA Strategic Documents</a></li>
+                                                                        <li class="sf-depth-3 sf-no-children"><a href="{{ route('resources.strategic-documents.pfm-rolling-plans') }}" class="sf-depth-3">PFM Rolling Plans</a></li>
                                                                     </ul>
                                                                 </li>
-                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('resources') }}" class="sf-depth-2">Budget Statements</a></li>
-                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('resources') }}" class="sf-depth-2">Speeches</a></li>
-                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('resources') }}" class="sf-depth-2">Press Releases</a></li>
+                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('resources.budget-statements') }}" class="sf-depth-2">Budget Statements</a></li>
+                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('resources.speeches') }}" class="sf-depth-2">Speeches</a></li>
+                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('resources.press-releases') }}" class="sf-depth-2">Press Releases</a></li>
                                                                 <li class="sf-depth-2 menuparent">
                                                                     <span class="sf-depth-2 menuparent nolink">Reports</span>
                                                                     <ul>
-                                                                        <li class="sf-depth-3 sf-no-children"><a href="{{ route('resources') }}" class="sf-depth-3">Revenue Returns</a></li>
-                                                                        <li class="sf-depth-3 sf-no-children"><a href="{{ route('resources') }}" class="sf-depth-3">Budget Performance Quarterly Reports</a></li>
-                                                                        <li class="sf-depth-3 sf-no-children"><a href="{{ route('resources') }}" class="sf-depth-3">Annual Economic Reports</a></li>
-                                                                        <li class="sf-depth-3 sf-no-children"><a href="{{ route('resources') }}" class="sf-depth-3">SOE Annual Consolidated Reports</a></li>
-                                                                        <li class="sf-depth-3 sf-no-children"><a href="{{ route('resources') }}" class="sf-depth-3">Debt and Aid</a></li>
-                                                                        <li class="sf-depth-3 sf-no-children"><a href="{{ route('resources') }}" class="sf-depth-3">Expenditure Reports</a></li>
+                                                                        <li class="sf-depth-3 sf-no-children"><a href="{{ route('resources.reports.revenue-returns') }}" class="sf-depth-3">Revenue Returns</a></li>
+                                                                        <li class="sf-depth-3 sf-no-children"><a href="{{ route('resources.reports.budget-performance-quarterly-reports') }}" class="sf-depth-3">Budget Performance Quarterly Reports</a></li>
+                                                                        <li class="sf-depth-3 sf-no-children"><a href="{{ route('resources.reports.annual-economic-reports') }}" class="sf-depth-3">Annual Economic Reports</a></li>
+                                                                        <li class="sf-depth-3 sf-no-children"><a href="{{ route('resources.reports.soe-annual-consolidated-reports') }}" class="sf-depth-3">SOE Annual Consolidated Reports</a></li>
+                                                                        <li class="sf-depth-3 sf-no-children"><a href="{{ route('resources.reports.debt-and-aid') }}" class="sf-depth-3">Debt and Aid</a></li>
+                                                                        <li class="sf-depth-3 sf-no-children"><a href="{{ route('resources.reports.expenditure-reports') }}" class="sf-depth-3">Expenditure Reports</a></li>
                                                                     </ul>
                                                                 </li>
-                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('resources') }}" class="sf-depth-2">Legislation</a></li>
-                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('resources') }}" class="sf-depth-2">Tenders</a></li>
-                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('resources') }}" class="sf-depth-2">Photo and Video Gallery</a></li>
+                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('resources.legislation') }}" class="sf-depth-2">Legislation</a></li>
+                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('resources.tenders') }}" class="sf-depth-2">Tenders</a></li>
+                                                                <li class="sf-depth-2 sf-no-children"><a href="{{ route('resources.photo-and-video-gallery') }}" class="sf-depth-2">Photo and Video Gallery</a></li>
                                                             </ul>
                                                         </li>
                                                         <li class="sf-depth-1 sf-no-children"><a href="{{ route('contact-us') }}" class="sf-depth-1">Contact Us</a></li>

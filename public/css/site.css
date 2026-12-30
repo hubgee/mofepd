@@ -321,6 +321,36 @@
     padding: 7px 8px;
 }
 
+/* Dedicated resource document listings (live-style subpages). */
+#page.resources-documents-page .downloadable-documents.views-row {
+    padding: 5px;
+    background-color: #f7f7f7;
+    border-top: 10px solid #fff;
+    border-bottom: 1px solid #c0c0c0;
+}
+
+#page.resources-documents-page .downloadable-documents table tbody tr td {
+    padding: 7px 8px !important;
+    border-bottom: 0 !important;
+}
+
+#page.resources-documents-page .downloadable-documents table tbody tr td span a {
+    margin-left: 0;
+    padding: 0 !important;
+    color: #008000 !important;
+    font-size: 15px;
+    font-weight: 700 !important;
+    line-height: 1.5 !important;
+}
+
+#page.resources-documents-page .downloadable-documents table tbody tr td span a:hover {
+    color: #cc0000 !important;
+}
+
+#page.resources-documents-page .downloadable-documents table tbody tr td span a:before {
+    content: none;
+}
+
 /* Departments ------------------------------------------------------------- */
 .region-highlighted .view-departments .views-row img {
     width: 100%;
