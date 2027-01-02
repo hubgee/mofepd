@@ -724,11 +724,12 @@
 .footer .contact-info li {
     margin: 0 0 14px;
     line-height: 1.5;
+    color: #fff;
 }
 
 .footer .contact-info i {
     width: 22px;
-    color: #008000;
+    color: #fff;
 }
 
 .block-visitors .item-list li {
